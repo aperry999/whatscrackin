@@ -52,6 +52,12 @@ export type CheckupMetrics = {
   benchmark?: Benchmark | null;
 };
 
+// Lone halves of emoji (from cutting text in the middle of one) make the AI request invalid JSON, so drop them,
+// and cut by whole characters rather than UTF-16 units.
+const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g;
+export const wellFormed = (s: string) => s.replace(LONE_SURROGATE, '');
+export const clip = (s: string, n: number) => Array.from(wellFormed(s)).slice(0, n).join('');
+
 const round = (n: number, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
 const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 const TYPE_LABEL: Record<string, string> = { IMAGE: 'Photo', VIDEO: 'Reel or video', CAROUSEL_ALBUM: 'Carousel' };
@@ -82,7 +88,7 @@ export function computeMetrics(p: IgProfile, now = Date.now()): CheckupMetrics {
     likes: x.likes,
     comments: x.comments,
     engagement: eng(x),
-    caption: x.caption.slice(0, 300),
+    caption: clip(x.caption, 300),
     permalink: x.permalink,
     mediaUrl: x.mediaUrl,
   }));
@@ -215,7 +221,7 @@ async function writeReport(m: CheckupMetrics, recentCaptions: string[]): Promise
           role: 'user',
           content: [
             ...(withImages ? images.map((p) => ({ type: 'image' as const, source: { type: 'url' as const, url: p.mediaUrl! } })) : []),
-            { type: 'text' as const, text: userPrompt(m, recentCaptions) },
+            { type: 'text' as const, text: wellFormed(userPrompt(m, recentCaptions)) },
           ],
         },
       ],
@@ -363,7 +369,7 @@ export async function buildCheckupReport(
     const recent = [...profile.posts]
       .sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp))
       .slice(0, 15)
-      .map((p) => p.caption.replace(/\s+/g, ' ').slice(0, 300))
+      .map((p) => clip(p.caption.replace(/\s+/g, ' '), 300))
       .filter(Boolean);
     content = await writeReport(metrics, recent);
     const adPost = metrics.topPosts[content.mock_ad.post_index] || metrics.topPosts[0];

@@ -117,3 +117,8 @@ create table if not exists benchmark_breweries (
   added_at timestamptz not null default now(),
   pulled_at timestamptz
 );
+
+-- Why a report failed (not_business, no_posts, busy, error) and what we found on Instagram, shown on the
+-- thank-you screen while the report is written.
+alter table checkup_reports add column if not exists failure_reason text;
+alter table checkup_reports add column if not exists ig_account jsonb;

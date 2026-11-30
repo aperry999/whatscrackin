@@ -1,14 +1,20 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { failureMessage } from '@/lib/failure-message';
 
 type Phase = 'working' | 'ready' | 'failed' | 'slow';
 
 // Shown after a checkup signup while the report builds (about 45 seconds). Steps advance on a timer
 // so there is something to watch, but the button only appears once the server says the report is done.
+type Account = { name: string; followers: number };
+const short = (n: number) => (n >= 10000 ? `${Math.round(n / 1000)}k` : n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
+
 export function ReportProgress({ link, handle, onReady }: { link: string; handle: string; onReady?: () => void }) {
+  const [account, setAccount] = useState<Account | null>(null);
+  const [reason, setReason] = useState<string | null>(null);
   const steps = [
-    `Finding @${handle} on Instagram`,
+    account ? `Found ${account.name}: Business account, ${short(account.followers)} followers` : `Finding @${handle} on Instagram`,
     'Reading your last 30 posts',
     'Counting likes and comments',
     'Spotting your best days and post types',
@@ -35,13 +41,17 @@ export function ReportProgress({ link, handle, onReady }: { link: string; handle
       if (stopped) return;
       try {
         const res = await fetch(`/api/checkup/status?id=${id}`, { cache: 'no-store' });
-        const { status } = (await res.json()) as { status: string };
+        const { status, reason: why, account: found } = (await res.json()) as { status: string; reason: string | null; account: Account | null };
+        if (found) setAccount(found);
         if (status === 'sent' || status === 'draft') {
           setPhase('ready');
           onReady?.();
           return;
         }
-        if (status === 'failed') return setPhase('failed');
+        if (status === 'failed') {
+          setReason(why);
+          return setPhase('failed');
+        }
       } catch {
         // A dropped connection on a phone: keep trying.
       }
@@ -66,7 +76,7 @@ export function ReportProgress({ link, handle, onReady }: { link: string; handle
       </div>
       <ol className="progress-steps">
         {steps.map((label, i) => {
-          const state = done || i < step ? 'done' : i === step && phase === 'working' ? 'now' : 'todo';
+          const state = done || i < step || (i === 0 && account) ? 'done' : i === step && phase === 'working' ? 'now' : 'todo';
           return (
             <li key={label} className={`step-${state}`}>
               <span className="step-mark" aria-hidden="true">{state === 'done' ? '✓' : ''}</span>
@@ -80,12 +90,7 @@ export function ReportProgress({ link, handle, onReady }: { link: string; handle
           See your report
         </a>
       )}
-      {phase === 'failed' && (
-        <p className="form-msg err">
-          We couldn&apos;t read @{handle}. Check the spelling, and make sure the account is a Business or Creator account
-          (Instagram: Settings, then Account type and tools). Then try again.
-        </p>
-      )}
+      {phase === 'failed' && <p className="form-msg err">{failureMessage(reason, handle, Boolean(account))}</p>}
       {phase === 'slow' && (
         <p className="muted">
           This one is taking longer than usual. <a href={link}>Open the report page</a>, or watch for the email.
@@ -94,3 +99,4 @@ export function ReportProgress({ link, handle, onReady }: { link: string; handle
     </div>
   );
 }
+

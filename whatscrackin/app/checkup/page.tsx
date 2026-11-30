@@ -28,7 +28,7 @@ export default async function CheckupPage({ searchParams }: { searchParams: Prom
             things to try this month. Written for whoever runs your account between shifts, not for marketing pros.
           </p>
           <ul className="checkup-gets">
-            <li><b>Your numbers in plain words.</b> How often you post, which posts land, and how you compare to breweries your size.</li>
+            <li><b>Your numbers in plain words.</b> How often you post, which posts land, and how you compare with other breweries.</li>
             <li><b>Three things to do this month.</b> Small tasks that fit a slow shift, with captions written for your upcoming events.</li>
             <li><b>A sample event ad.</b> Built from your own best post, so you can see what promotion could look like.</li>
           </ul>

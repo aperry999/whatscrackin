@@ -34,7 +34,7 @@ export default async function CheckupPage({ searchParams }: { searchParams: Prom
           </ul>
         </div>
         <div className="panel">
-          <span className="eyebrow">Takes about 30 seconds</span>
+          <span className="eyebrow">Takes about 60 seconds</span>
           <CheckupForm campaign={campaign} />
         </div>
       </section>

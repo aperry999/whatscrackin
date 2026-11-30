@@ -90,7 +90,12 @@ export default async function CheckupReportPage({ params }: { params: Promise<{ 
         <div><b>{fmt(m.avgLikes)}</b><span>average likes a post</span></div>
         <div><b>{m.engagementRatePct}%</b><span>of followers like or comment on a typical post</span></div>
       </section>
-      <p className="muted report-note">Based on your last {m.postsAnalyzed} posts. Instagram only shares public post numbers with us, so this doesn&apos;t include your Stories, reach, saves or shares. If you post a lot of Stories, you&apos;re doing more than these numbers show.</p>
+      <p className="muted report-note">Based on your last {m.postsAnalyzed} feed posts and reels.</p>
+      <aside className="report-callout" aria-label="What this report doesn't include">
+        <b>Instagram Stories aren&apos;t included.</b> Instagram doesn&apos;t share Stories with outside tools, and they disappear after 24 hours,
+        so this checkup only covers your feed posts and reels. We also can&apos;t see reach, saves or shares. If you post a lot of Stories,
+        you&apos;re doing more than these numbers show.
+      </aside>
 
       {m.benchmark && (
         <section className="report-compare" aria-label="How you compare">

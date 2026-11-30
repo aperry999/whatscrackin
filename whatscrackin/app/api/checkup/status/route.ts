@@ -8,6 +8,10 @@ export async function GET(req: Request) {
   const id = new URL(req.url).searchParams.get('id') || '';
   if (!/^[a-f0-9]{20}$/.test(id)) return NextResponse.json({ status: 'unknown' }, { status: 400 });
   await ready();
-  const [r] = await db()<{ status: string }[]>`select status from checkup_reports where id = ${id}`;
-  return NextResponse.json({ status: r?.status || 'unknown' }, { headers: { 'Cache-Control': 'no-store' } });
+  const [r] = await db()<{ status: string; failure_reason: string | null; ig_account: { name: string; followers: number } | null }[]>`
+    select status, failure_reason, ig_account from checkup_reports where id = ${id}`;
+  return NextResponse.json(
+    { status: r?.status || 'unknown', reason: r?.failure_reason ?? null, account: r?.ig_account ?? null },
+    { headers: { 'Cache-Control': 'no-store' } },
+  );
 }

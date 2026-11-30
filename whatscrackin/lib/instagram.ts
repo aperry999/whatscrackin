@@ -39,7 +39,11 @@ async function graph(path: string): Promise<Record<string, any>> {
   if (!res.ok) {
     const msg = String(data?.error?.message || `Graph API error ${res.status}`);
     // Business Discovery answers this way for personal accounts and handles that don't exist.
-    if (/business_discovery|cannot be found|Invalid user id/i.test(msg)) throw new InstagramLookupError(msg, 'not_business');
+    // Rate limits can mention business_discovery too, so rule those out first.
+    const code = data?.error?.code;
+    const busy = [1, 2, 4, 17, 32, 613, 80002].includes(Number(code)) || /limit|too many calls|temporar/i.test(msg);
+    if (!busy && /business_discovery|cannot be found|Invalid user id/i.test(msg)) throw new InstagramLookupError(msg, 'not_business');
+    if (busy) throw new InstagramLookupError(`${msg}${code ? ` (code ${code})` : ''}`, 'api');
     throw new InstagramLookupError(msg, 'api');
   }
   return data;

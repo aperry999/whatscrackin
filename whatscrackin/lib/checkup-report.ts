@@ -52,6 +52,12 @@ export type CheckupMetrics = {
   benchmark?: Benchmark | null;
 };
 
+// Lone halves of emoji (from cutting text in the middle of one) make the AI request invalid JSON, so drop them,
+// and cut by whole characters rather than UTF-16 units.
+const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g;
+export const wellFormed = (s: string) => s.replace(LONE_SURROGATE, '');
+export const clip = (s: string, n: number) => Array.from(wellFormed(s)).slice(0, n).join('');
+
 const round = (n: number, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
 const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 const TYPE_LABEL: Record<string, string> = { IMAGE: 'Photo', VIDEO: 'Reel or video', CAROUSEL_ALBUM: 'Carousel' };
@@ -82,7 +88,7 @@ export function computeMetrics(p: IgProfile, now = Date.now()): CheckupMetrics {
     likes: x.likes,
     comments: x.comments,
     engagement: eng(x),
-    caption: x.caption.slice(0, 300),
+    caption: clip(x.caption, 300),
     permalink: x.permalink,
     mediaUrl: x.mediaUrl,
   }));
@@ -215,7 +221,7 @@ async function writeReport(m: CheckupMetrics, recentCaptions: string[]): Promise
           role: 'user',
           content: [
             ...(withImages ? images.map((p) => ({ type: 'image' as const, source: { type: 'url' as const, url: p.mediaUrl! } })) : []),
-            { type: 'text' as const, text: userPrompt(m, recentCaptions) },
+            { type: 'text' as const, text: wellFormed(userPrompt(m, recentCaptions)) },
           ],
         },
       ],
@@ -301,6 +307,35 @@ async function downloadAdImage(url: string | null | undefined): Promise<{ data: 
   }
 }
 
+// Why a report failed, so the brewery sees the right message:
+// not_business (personal account or wrong handle), no_posts, busy (Meta limit or outage: try later), error (our side).
+export type FailureReason = 'not_business' | 'no_posts' | 'busy' | 'error';
+
+const isMetaBusy = (err: unknown) =>
+  err instanceof InstagramLookupError &&
+  err.reason === 'api' &&
+  /limit|too many|temporar|unavailable|unexpected error|try again|(#|code\W*)(1|2|4|17|32|613|80002)\b/i.test(err.message);
+
+export function failureReasonFor(err: unknown): FailureReason {
+  if (err instanceof InstagramLookupError) {
+    if (err.reason === 'not_business') return 'not_business';
+    if (err.reason === 'not_found') return /no posts/i.test(err.message) ? 'no_posts' : 'not_business';
+    if (isMetaBusy(err)) return 'busy';
+  }
+  return 'error';
+}
+
+// One retry after a short wait for Meta hiccups; a wrong or personal account fails straight away.
+async function lookupWithRetry(handle: string) {
+  try {
+    return await lookupInstagram(handle);
+  } catch (err) {
+    if (!(err instanceof InstagramLookupError) || err.reason === 'not_business' || err.reason === 'config') throw err;
+    await new Promise((r) => setTimeout(r, 5000));
+    return lookupInstagram(handle);
+  }
+}
+
 // Builds (or rebuilds) the report for a request. With autoSend, a successful report is emailed to the brewery right away.
 export async function buildCheckupReport(
   requestId: number,
@@ -319,8 +354,12 @@ export async function buildCheckupReport(
   let content: CheckupContent | null = null;
   let error: string | null = null;
   let adImage: { data: Buffer; type: string } | null = null;
+  let failureReason: FailureReason | null = null;
   try {
-    const profile = await lookupInstagram(req.ig_handle);
+    const profile = await lookupWithRetry(req.ig_handle);
+    // Let the thank-you screen show what we found while the rest of the report is written.
+    await db()`update checkup_reports set ig_account = ${db().json({ name: profile.name, followers: profile.followers, posts: profile.totalPosts })}
+      where request_id = ${requestId}`.catch((e) => console.error('ig_account update failed', e));
     metrics = computeMetrics(profile);
     if (metrics.postsAnalyzed === 0) throw new InstagramLookupError('This account has no posts yet.', 'not_found');
     metrics.benchmark = await benchmarkFor(req.city, req.ig_handle, metrics).catch((e) => {
@@ -330,13 +369,14 @@ export async function buildCheckupReport(
     const recent = [...profile.posts]
       .sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp))
       .slice(0, 15)
-      .map((p) => p.caption.replace(/\s+/g, ' ').slice(0, 300))
+      .map((p) => clip(p.caption.replace(/\s+/g, ' '), 300))
       .filter(Boolean);
     content = await writeReport(metrics, recent);
     const adPost = metrics.topPosts[content.mock_ad.post_index] || metrics.topPosts[0];
     adImage = await downloadAdImage(adPost?.mediaUrl);
   } catch (err) {
     status = 'failed';
+    failureReason = failureReasonFor(err);
     error =
       err instanceof InstagramLookupError && err.reason === 'not_business'
         ? `@${req.ig_handle} isn't a Business or Creator account, or the handle is wrong. (${err.message})`
@@ -347,12 +387,12 @@ export async function buildCheckupReport(
   }
 
   await db()`
-    insert into checkup_reports (id, request_id, status, metrics, content, error, ad_image, ad_image_type)
+    insert into checkup_reports (id, request_id, status, metrics, content, error, failure_reason, ad_image, ad_image_type)
     values (${id}, ${requestId}, ${status}, ${metrics ? db().json(metrics as any) : null}, ${content ? db().json(content as any) : null}, ${error},
-      ${adImage?.data ?? null}, ${adImage?.type ?? null})
+      ${failureReason}, ${adImage?.data ?? null}, ${adImage?.type ?? null})
     on conflict (request_id) do update set
       status = excluded.status, metrics = excluded.metrics, content = excluded.content,
-      error = excluded.error, ad_image = excluded.ad_image, ad_image_type = excluded.ad_image_type, updated_at = now(), sent_at = null`;
+      error = excluded.error, failure_reason = excluded.failure_reason, ad_image = excluded.ad_image, ad_image_type = excluded.ad_image_type, updated_at = now(), sent_at = null`;
 
   let finalStatus: 'draft' | 'sent' | 'failed' = status;
   let sendError: string | null = null;

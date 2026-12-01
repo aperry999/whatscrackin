@@ -5,6 +5,7 @@ import { sendOwnerAlert } from './alerts';
 import { db, ready } from './db';
 import { sendEmail } from './email';
 import { checkupOrigin } from './site';
+import { extraUnlimitedEmails } from './checkup-unlimited';
 import { benchmarkFor, type Benchmark } from './benchmarks';
 import { InstagramLookupError, lookupInstagram, type IgPost, type IgProfile } from './instagram';
 
@@ -282,12 +283,15 @@ export const formatDay = (d: Date) =>
   d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: process.env.SITE_TZ || 'America/New_York' });
 
 // The newest report for a handle that isn't a failure: used for the 30-day limit and the refresh button.
+// Reports run by admins or CHECKUP_UNLIMITED_EMAILS (demos) are left out, so they never use up a brewery's free report.
 export async function latestReportFor(handle: string): Promise<{ id: string; status: string; created_at: Date } | null> {
   await ready();
+  const unlimited = extraUnlimitedEmails();
   const [r] = await db()<{ id: string; status: string; created_at: Date }[]>`
     select rep.id, rep.status, rep.created_at from checkup_reports rep
     join checkup_requests req on req.id = rep.request_id
     where req.ig_handle = ${handle} and rep.status <> 'failed'
+      and req.email not in (select email from admins) and not (req.email = any(${unlimited}::text[]))
     order by rep.created_at desc limit 1`;
   return r ?? null;
 }

@@ -6,6 +6,7 @@ import { db, ready } from '@/lib/db';
 import { currentOrigin } from '@/lib/site';
 import { cleanEmail } from '@/lib/email';
 import { cleanCampaign } from '@/lib/campaign';
+import { isUnlimitedEmail } from '@/lib/checkup-unlimited';
 import { splitCity } from '@/lib/benchmarks';
 import { cleanState } from '@/lib/states';
 
@@ -58,16 +59,19 @@ export async function POST(req: Request) {
   const lead: CheckupLead = { brewery, city, handle, name, email, role, campaign };
   const origin = await currentOrigin(); // read now: request headers aren't available inside after()
 
+  // Admins and CHECKUP_UNLIMITED_EMAILS skip both limits below and always get a freshly built report.
+  const unlimited = await isUnlimitedEmail(email);
+
   // One person can't run free reports on lots of different breweries.
   const [{ n: otherHandles }] = await db()<{ n: number }[]>`
     select count(distinct ig_handle)::int as n from checkup_requests
     where email = ${email} and ig_handle <> ${handle} and created_at > now() - interval '30 days' and reused_report is null`;
-  if (otherHandles >= MAX_HANDLES_PER_EMAIL) {
+  if (!unlimited && otherHandles >= MAX_HANDLES_PER_EMAIL) {
     return reply(`You've already requested reports for ${MAX_HANDLES_PER_EMAIL} breweries this month. Reply to one of your report emails and we'll help.`, 429);
   }
 
   // One free report per Instagram account every 30 days. A second signup in that window gets the existing report.
-  const existing = await latestReportFor(handle);
+  const existing = unlimited ? null : await latestReportFor(handle);
   if (existing && Date.now() < nextFreeDate(existing.created_at).getTime()) {
     await db()`insert into checkup_requests (brewery, city, ig_handle, name, email, who_posts, source, reused_report, campaign)
       values (${brewery}, ${city}, ${handle}, ${name}, ${email}, ${role}, 'form', ${existing.id}, ${campaign})`;
@@ -84,7 +88,9 @@ export async function POST(req: Request) {
     });
   }
 
-  alertCheckup('Instagram checkup request', lead, { Form: 'Crackem Instagram checkup (/checkup)' });
+  alertCheckup(unlimited ? 'Instagram checkup (unlimited email, demo)' : 'Instagram checkup request', lead, {
+    Form: 'Crackem Instagram checkup (/checkup)',
+  });
   const reportId = await startCheckup(lead, 'form', origin);
   const thanks = `Thanks! We'll email the report for @${handle} to ${email} in a few minutes.`;
   // The thank-you screen links straight to the report, which fills in about a minute later.

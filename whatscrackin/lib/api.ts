@@ -17,6 +17,9 @@ export async function readForm(req: Request): Promise<Record<string, string> | '
   }
 }
 
+// Checkup routes allow more: at events, everyone on the venue Wi-Fi can share one IP address.
+export const CHECKUP_PER_IP = 100;
+
 // Best-effort limit per IP per server instance, to slow down scripted floods.
 const hits = new Map<string, { n: number; reset: number }>();
 export function tooMany(req: Request, max = 20, windowMs = 10 * 60 * 1000) {

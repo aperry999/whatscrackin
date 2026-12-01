@@ -1,4 +1,4 @@
-import { readForm, reply, tooMany } from '@/lib/api';
+import { CHECKUP_PER_IP, readForm, reply, tooMany } from '@/lib/api';
 import { alertOwners } from '@/lib/alerts';
 import { db, ready } from '@/lib/db';
 
@@ -6,7 +6,7 @@ const LABELS: Record<string, string> = { yes: 'Yes', no: 'No', boosted: 'Just bo
 
 // Saves the brewery's answer to "Have you run Instagram or Facebook ads before?" from its report page.
 export async function POST(req: Request) {
-  if (tooMany(req)) return reply('Too many tries. Wait a few minutes and try again.', 429);
+  if (tooMany(req, CHECKUP_PER_IP)) return reply('Too many tries. Wait a few minutes and try again.', 429);
   const form = await readForm(req);
   if (!form || form === 'bot') return reply('Something went wrong. Try again.', 400);
   const id = form.report || '';

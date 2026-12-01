@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { readForm, reply, tooMany } from '@/lib/api';
+import { CHECKUP_PER_IP, readForm, reply, tooMany } from '@/lib/api';
 import { formatDay, latestReportFor, nextFreeDate } from '@/lib/checkup-report';
 import { alertCheckup, startCheckup } from '@/lib/checkup-start';
 import { db, ready } from '@/lib/db';
@@ -10,7 +10,7 @@ export const maxDuration = 300;
 // "Get an updated report" on a report page. Builds a fresh report for the same brewery once 30 days have passed.
 // Asking is the signal: the owner is alerted, since a brewery coming back for more is a warm lead.
 export async function POST(req: Request) {
-  if (tooMany(req)) return reply('Too many tries. Wait a few minutes and try again.', 429);
+  if (tooMany(req, CHECKUP_PER_IP)) return reply('Too many tries. Wait a few minutes and try again.', 429);
   const form = await readForm(req);
   if (!form || form === 'bot') return reply('Something went wrong. Try again.', 400);
   const id = form.report || '';

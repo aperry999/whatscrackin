@@ -1,5 +1,5 @@
 import { after, NextResponse } from 'next/server';
-import { readForm, reply, tooMany } from '@/lib/api';
+import { CHECKUP_PER_IP, readForm, reply, tooMany } from '@/lib/api';
 import { emailCheckupReport, formatDay, latestReportFor, nextFreeDate } from '@/lib/checkup-report';
 import { alertCheckup, startCheckup, type CheckupLead } from '@/lib/checkup-start';
 import { db, ready } from '@/lib/db';
@@ -29,7 +29,7 @@ function cleanHandle(raw: string | undefined): string | null {
 }
 
 export async function POST(req: Request) {
-  if (tooMany(req)) return reply('Too many tries. Wait a few minutes and try again.', 429);
+  if (tooMany(req, CHECKUP_PER_IP)) return reply('Too many tries. Wait a few minutes and try again.', 429);
   const form = await readForm(req);
   // The checkup form has no hidden spam-trap field (browser autofill kept tripping it);
   // the rate limit and manual review before sending cover abuse.

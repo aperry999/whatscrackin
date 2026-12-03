@@ -164,6 +164,8 @@ export function CheckupForm({ campaign = null }: { campaign?: string | null }) {
   const [status, setStatus] = useState<Status>({ kind: 'idle' });
   const [handle, setHandle] = useState('');
   const [reportReady, setReportReady] = useState(false);
+  // True once the report build has finished, failed or stalled; the "Add another brewery" button waits for it.
+  const [buildStopped, setBuildStopped] = useState(false);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -171,6 +173,7 @@ export function CheckupForm({ campaign = null }: { campaign?: string | null }) {
     const f = new FormData(form);
     setStatus({ kind: 'busy' });
     setReportReady(false);
+    setBuildStopped(false);
     const get = (k: string) => String(f.get(k) || '');
     setHandle(get('handle').trim().replace(/^.*instagram\.com\//i, '').replace(/[/?#].*$/, '').replace(/^@+/, '').toLowerCase());
     const result = await post('/api/checkup', {
@@ -200,10 +203,12 @@ export function CheckupForm({ campaign = null }: { campaign?: string | null }) {
             See the report
           </a>
         )}
-        {!status.existing && status.reportLink && <ReportProgress link={status.reportLink} handle={handle} onReady={() => setReportReady(true)} />}
+        {!status.existing && status.reportLink && <ReportProgress link={status.reportLink} handle={handle} onReady={() => setReportReady(true)} onStop={() => setBuildStopped(true)} />}
+        {(status.existing || !status.reportLink || reportReady || buildStopped) && (
         <button className="btn btn-ghost sm" type="button" style={{ alignSelf: 'flex-start' }} onClick={() => setStatus({ kind: 'idle' })}>
           Add another brewery
         </button>
+        )}
       </div>
     );
   }

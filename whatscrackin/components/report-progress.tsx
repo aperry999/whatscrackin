@@ -10,7 +10,7 @@ type Phase = 'working' | 'ready' | 'failed' | 'slow';
 type Account = { name: string; followers: number };
 const short = (n: number) => (n >= 10000 ? `${Math.round(n / 1000)}k` : n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
 
-export function ReportProgress({ link, handle, onReady }: { link: string; handle: string; onReady?: () => void }) {
+export function ReportProgress({ link, handle, onReady, onStop }: { link: string; handle: string; onReady?: () => void; onStop?: () => void }) {
   const [account, setAccount] = useState<Account | null>(null);
   const [reason, setReason] = useState<string | null>(null);
   const steps = [
@@ -50,12 +50,16 @@ export function ReportProgress({ link, handle, onReady }: { link: string; handle
         }
         if (status === 'failed') {
           setReason(why);
+          onStop?.();
           return setPhase('failed');
         }
       } catch {
         // A dropped connection on a phone: keep trying.
       }
-      if (Date.now() - started > 3 * 60 * 1000) return setPhase('slow');
+      if (Date.now() - started > 3 * 60 * 1000) {
+        onStop?.();
+        return setPhase('slow');
+      }
       setTimeout(check, 3000);
     }
     const t = setTimeout(check, 3000);

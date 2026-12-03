@@ -22,7 +22,7 @@ export default async function CheckupPage({ searchParams }: { searchParams: Prom
       <section className="wrap checkup-hero">
         <div className="copy">
           <span className="eyebrow">Crackem · For breweries</span>
-          <h1>How&apos;s your brewery&apos;s Instagram pulling?</h1>
+          <h1>How&apos;s your brewery&apos;s Instagram doing?</h1>
           <p className="muted checkup-lede">
             Tell us where to find you and we&apos;ll email a free report on your Instagram: what&apos;s working, what isn&apos;t, and three
             things to try this month. Written for whoever runs your account between shifts, not for marketing pros.

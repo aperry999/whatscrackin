@@ -4,16 +4,6 @@
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-04",
-"link": "https://www.instagram.com/reel/DgAsHYsx0hf/",
-"time": "10:00",
-"title": "Black Friday Brunch",
-"venue": "Gilde Brewery",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-04",
 "link": "https://www.instagram.com/p/DeiN0Xzjlx1/",
 "time": "12:00",
 "title": "Friday Camp Lunch",
@@ -28,16 +18,6 @@
 "time": "12:00",
 "title": "$3 Off Flatbreads",
 "venue": "Lore Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgP7QTcR8kM/",
-"time": "12:00",
-"title": "Black Friday Sugar Cookie 4-Pack Sale",
-"venue": "Sugar Creek Brewing Company",
 "weekly": true
 },
 {
@@ -179,16 +159,6 @@
 "time": "17:00",
 "title": "Food Truck: Chutney Cat",
 "venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgDY6g4JWw4/",
-"time": "18:00",
-"title": "Black Friday Bluegrass Bash with Crystal Fountains",
-"venue": "Divine Barrel Brewing",
-"weekly": true
 },
 {
 "cat": "food_truck_food_special",
@@ -421,15 +391,6 @@
 "weekly": true
 },
 {
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgLBFk_l-pO/",
-"title": "Black Friday 25% Off Packaged Beer & Happy Medium",
-"venue": "Hi-Wire Brewing",
-"weekly": true
-},
-{
 "cat": "beer_release_tap_takeover",
 "city": "charlotte",
 "date": "2026-12-04",
@@ -455,30 +416,12 @@
 "weekly": true
 },
 {
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/reel/DgJTQJYhdr6/",
-"title": "Black Friday Monstro Sale",
-"venue": "NoDa Brewing Company",
-"weekly": true
-},
-{
 "cat": "live_music",
 "city": "charlotte",
 "date": "2026-12-04",
 "link": "https://www.instagram.com/p/DfOKWTXldGt/",
 "title": "Live Music",
 "venue": "Old Armor Beer Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgNJ_8hFuZw/",
-"title": "Black Friday Sale",
-"venue": "Percent Tap House",
 "weekly": true
 },
 {
@@ -515,15 +458,6 @@
 "link": "https://www.instagram.com/p/DgXrS9Txpv6/",
 "title": "Friday Flight Day",
 "venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "charlotte",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgQAMcOkRG4/",
-"title": "Black Friday Merch Sale & New Merch Drop",
-"venue": "Royal Bliss Brewing Co.",
 "weekly": true
 },
 {
@@ -1065,16 +999,6 @@
 "time": "18:30",
 "title": "Live Music: Chris Suter",
 "venue": "Lake Wylie Brewing Co."
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-05",
-"link": "https://www.instagram.com/p/DgJUE2WEaIq/",
-"time": "18:30",
-"title": "Small Business Saturday Live Music with The Ticket Band",
-"venue": "Royal Bliss Brewing Co.",
-"weekly": true
 },
 {
 "cat": "live_music",
@@ -4706,16 +4630,6 @@
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-11",
-"link": "https://www.instagram.com/reel/DgAsHYsx0hf/",
-"time": "10:00",
-"title": "Black Friday Brunch",
-"venue": "Gilde Brewery",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-11",
 "link": "https://www.instagram.com/p/DeiN0Xzjlx1/",
 "time": "12:00",
 "title": "Friday Camp Lunch",
@@ -4730,16 +4644,6 @@
 "time": "12:00",
 "title": "$3 Off Flatbreads",
 "venue": "Lore Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgP7QTcR8kM/",
-"time": "12:00",
-"title": "Black Friday Sugar Cookie 4-Pack Sale",
-"venue": "Sugar Creek Brewing Company",
 "weekly": true
 },
 {
@@ -4809,16 +4713,6 @@
 "time": "17:00",
 "title": "Food Truck: Tigers Halal",
 "venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgDY6g4JWw4/",
-"time": "18:00",
-"title": "Black Friday Bluegrass Bash with Crystal Fountains",
-"venue": "Divine Barrel Brewing",
-"weekly": true
 },
 {
 "cat": "trivia_games",
@@ -4959,15 +4853,6 @@
 "weekly": true
 },
 {
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgLBFk_l-pO/",
-"title": "Black Friday 25% Off Packaged Beer & Happy Medium",
-"venue": "Hi-Wire Brewing",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-11",
@@ -4985,15 +4870,6 @@
 "weekly": true
 },
 {
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/reel/DgJTQJYhdr6/",
-"title": "Black Friday Monstro Sale",
-"venue": "NoDa Brewing Company",
-"weekly": true
-},
-{
 "cat": "beer_release_tap_takeover",
 "city": "charlotte",
 "date": "2026-12-11",
@@ -5008,15 +4884,6 @@
 "link": "https://www.instagram.com/p/DfOKWTXldGt/",
 "title": "Live Music",
 "venue": "Old Armor Beer Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgNJ_8hFuZw/",
-"title": "Black Friday Sale",
-"venue": "Percent Tap House",
 "weekly": true
 },
 {
@@ -5061,15 +4928,6 @@
 "link": "https://www.instagram.com/p/DeHX8FADY_B/",
 "title": "Friday Flight Day",
 "venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "charlotte",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgQAMcOkRG4/",
-"title": "Black Friday Merch Sale & New Merch Drop",
-"venue": "Royal Bliss Brewing Co.",
 "weekly": true
 },
 {
@@ -5269,16 +5127,6 @@
 "time": "18:30",
 "title": "Live Music: Donnie Honeycutt",
 "venue": "Lake Wylie Brewing Co."
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-12",
-"link": "https://www.instagram.com/p/DgJUE2WEaIq/",
-"time": "18:30",
-"title": "Small Business Saturday Live Music with The Ticket Band",
-"venue": "Royal Bliss Brewing Co.",
-"weekly": true
 },
 {
 "cat": "live_music",
@@ -5546,16 +5394,6 @@
 "time": "12:00",
 "title": "Panthers Sunday Night Football Watch Party",
 "venue": "HopFly Brewing Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgTCKhiz_ZS/",
-"time": "12:00",
-"title": "Small Brewery Sunday",
-"venue": "Hoptown Brewing Company",
 "weekly": true
 },
 {
@@ -9360,15 +9198,6 @@
 "venue": "RockPit Brewing & Distilling"
 },
 {
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/reel/DgPzGpTv1DO/",
-"title": "Black Friday Merch Sale",
-"venue": "Celebration Brewing",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-04",
@@ -9394,15 +9223,6 @@
 "venue": "Home State Brewing Co."
 },
 {
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgPyhpaFd5Z/",
-"title": "Black Friday 50% Off Select Beers",
-"venue": "Hourglass Brewing",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-04",
@@ -9417,25 +9237,6 @@
 "link": "https://ivanhoeparkbrewing.com/event/one-done-weekend-party-starter-7/",
 "title": "One & Done Weekend Party Starter",
 "venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-04",
-"featured": true,
-"link": "https://www.instagram.com/p/DgNiggHtugv/",
-"title": "Black Friday $5 Core Pours",
-"venue": "RockPit Brewing & Distilling",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-04",
-"link": "https://www.instagram.com/p/DgQKfdxFnGv/",
-"title": "Black Friday Deals",
-"venue": "Windermere Brewing Company",
 "weekly": true
 },
 {
@@ -9499,17 +9300,6 @@
 "time": "12:00",
 "title": "Food truck: Lenador Argentinian Grill",
 "venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-05",
-"featured": true,
-"link": "https://www.instagram.com/reel/DgSW7y0hzaZ/",
-"time": "12:00",
-"title": "Small Business Saturday Gift Card Sale",
-"venue": "Toll Road Brewing Company",
 "weekly": true
 },
 {
@@ -10391,16 +10181,6 @@
 "weekly": true
 },
 {
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-08",
-"link": "https://www.instagram.com/p/DgGcXfRRC2I/",
-"time": "18:30",
-"title": "Ten10 Run Club Thanksgiving Food Drive",
-"venue": "Ten10 Brewing Co.",
-"weekly": true
-},
-{
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2026-12-08",
@@ -11181,24 +10961,6 @@
 "venue": "Ivanhoe Park Brewing Co"
 },
 {
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/reel/DgPzGpTv1DO/",
-"title": "Black Friday Merch Sale",
-"venue": "Celebration Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgPyhpaFd5Z/",
-"title": "Black Friday 50% Off Select Beers",
-"venue": "Hourglass Brewing",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-11",
@@ -11213,25 +10975,6 @@
 "link": "https://ivanhoeparkbrewing.com/event/one-done-weekend-party-starter-8/",
 "title": "One & Done Weekend Party Starter",
 "venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-11",
-"featured": true,
-"link": "https://www.instagram.com/p/DgNiggHtugv/",
-"title": "Black Friday $5 Core Pours",
-"venue": "RockPit Brewing & Distilling",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-11",
-"link": "https://www.instagram.com/p/DgQKfdxFnGv/",
-"title": "Black Friday Deals",
-"venue": "Windermere Brewing Company",
 "weekly": true
 },
 {
@@ -11281,17 +11024,6 @@
 "time": "12:00",
 "title": "Food truck: Lenador Argentinian Grill",
 "venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-12",
-"featured": true,
-"link": "https://www.instagram.com/reel/DgSW7y0hzaZ/",
-"time": "12:00",
-"title": "Small Business Saturday Gift Card Sale",
-"venue": "Toll Road Brewing Company",
 "weekly": true
 },
 {
@@ -11946,16 +11678,6 @@
 "time": "18:30",
 "title": "Real roots",
 "venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-15",
-"link": "https://www.instagram.com/p/DgGcXfRRC2I/",
-"time": "18:30",
-"title": "Ten10 Run Club Thanksgiving Food Drive",
-"venue": "Ten10 Brewing Co.",
-"weekly": true
 },
 {
 "cat": "trivia_games",

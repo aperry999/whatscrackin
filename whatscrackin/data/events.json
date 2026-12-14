@@ -1,880 +1,6 @@
 {
 "events": [
 {
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeUMXNIjDJ8/",
-"time": "10:00",
-"title": "Sunday Funday Brunch",
-"venue": "Gilde Brewery",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsmfOtNW0W/",
-"time": "10:00",
-"title": "All You Can Eat Brunch",
-"venue": "Heist Brewery"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Dg3cqvzylKU/",
-"time": "10:00",
-"title": "Swiftie Brunch with Anna J",
-"venue": "Heist Brewery"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Df-G085jF07/",
-"time": "10:00",
-"title": "HopFly Sunday Funday",
-"venue": "HopFly Brewing Company",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgyWebjRwkh/",
-"time": "10:00",
-"title": "Panthers Pre-Game",
-"venue": "HopFly Brewing Company"
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg2vMmZFeSE/",
-"time": "10:30",
-"title": "Yoga Untapped",
-"venue": "Amor Artis Brewing"
-},
-{
-"cat": "fundraiser_community",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgjBzvciN1h/",
-"time": "11:00",
-"title": "Blood Drive",
-"venue": "Birdsong Brewing Co."
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgqwZxXiIJw/",
-"time": "11:00",
-"title": "Golosinas De Mi Tierra food truck",
-"venue": "Birdsong Brewing Co."
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0TcTVhWJT/",
-"time": "11:00",
-"title": "Brunch with Santa",
-"venue": "Brewers at 4001 Yancey"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsmfOtNW0W/",
-"time": "11:00",
-"title": "Swiftie Brunch with Anna J",
-"venue": "Heist Brewery"
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgdgAPTBe7v/",
-"time": "11:00",
-"title": "Santa, Grinch & Brunch",
-"venue": "Lake Wylie Brewing Co."
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgQSjxKvfwP/",
-"time": "11:00",
-"title": "Santa Claus Visit",
-"venue": "Legion Brewing West Morehead"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgu9eWvFnHU/",
-"time": "11:00",
-"title": "Special Wing Menu Food Truck",
-"venue": "Percent Tap House"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0-LhgmPAk/",
-"time": "11:00",
-"title": "Special Wing Menu with For Crying Out Loud Tasty",
-"venue": "Percent Tap House"
-},
-{
-"cat": "class_workshop",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfQA3ZfHyAh/",
-"time": "11:15",
-"title": "Free Figure Drawing",
-"venue": "Free Range Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dd9PBp_jT-f/",
-"time": "11:30",
-"title": "Mahjong",
-"venue": "NoDa Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfqauvWDhwh/",
-"time": "12:00",
-"title": "Praise Cheeses food truck",
-"venue": "Burial Beer Co. Charlotte Taproom",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgpixQ8lfTy/",
-"time": "12:00",
-"title": "Tacos Las Catrinas",
-"venue": "Hoptown Brewing Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgtWUWVggFa/",
-"time": "12:00",
-"title": "Ady's Pita",
-"venue": "Lake Norman Brewery"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgtWUWVggFa/",
-"time": "12:00",
-"title": "Cornhole",
-"venue": "Lake Norman Brewery",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeW6leTx5nO/",
-"time": "12:00",
-"title": "Sunday Football",
-"venue": "Lore Brewing Company",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaaYvon8PL/",
-"time": "12:00",
-"title": "Bookish Market",
-"venue": "NoDa Brewing Company"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgu9eWvFnHU/",
-"time": "12:00",
-"title": "$5 Mimosas All Day",
-"venue": "Percent Tap House"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgu9eWvFnHU/",
-"time": "12:00",
-"title": "For Crying Out Loud Tasty Food Truck",
-"venue": "Percent Tap House"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0-LhgmPAk/",
-"time": "12:00",
-"title": "For Crying Out Loud Tasty Food Vendor",
-"venue": "Percent Tap House"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgu9eWvFnHU/",
-"time": "12:00",
-"title": "NFL Sunday Games",
-"venue": "Percent Tap House"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgu9eWvFnHU/",
-"time": "12:00",
-"title": "Panthers Watch Party",
-"venue": "Percent Tap House"
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0G2zwmh0u/",
-"time": "12:00",
-"title": "Cooking with the Classics Sunday Brunch with Jazzy Mike",
-"venue": "Petty Thieves Brewing Co"
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Df52hBDl6H-/",
-"time": "12:00",
-"title": "Free Photos with Santa",
-"venue": "Resident Culture"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgIVcQVl6Hu/",
-"time": "12:00",
-"title": "Holiday Meet & Greet with Santa and Mrs. Claus + Local Vendor Market",
-"venue": "Resident Culture"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgp7GxtgDZD/",
-"time": "12:00",
-"title": "Santa Bazaar",
-"venue": "Resident Culture"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeXFemyRN06/",
-"time": "12:00",
-"title": "Sunday Pitcher and Mimosa Specials",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeKTcLrka9V/",
-"time": "12:00",
-"title": "Rooftop Yoga",
-"venue": "The Chamber by Wooden Robot",
-"weekly": true
-},
-{
-"cat": "fundraiser_community",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgfX67WiBoZ/",
-"time": "12:00",
-"title": "Holiday Toy Drive and Party with Santa",
-"venue": "Triple C Brewing Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/De6xJgeCA1L/",
-"time": "12:00",
-"title": "Izzy's GameDay Specials & $1.25 Wings",
-"venue": "Triple C Brewing Company",
-"weekly": true
-},
-{
-"cat": "fundraiser_community",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgSeAUxmwhi/",
-"time": "12:00",
-"title": "Toy Drive & MiniTruck Meet Up with Santa",
-"venue": "Triple C Brewing Company"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeXFq-2FAl5/",
-"time": "13:00",
-"title": "Sunday Funday Football",
-"venue": "Americana Beer Company",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgkzthzpdve/",
-"time": "13:00",
-"title": "Panthers vs Saints",
-"venue": "Club West Brewing"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgtoKeahxOV/",
-"time": "13:00",
-"title": "Browns vs. Falcons",
-"venue": "Heist Brewery and Barrel Arts"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dechyl3B88G/",
-"time": "13:00",
-"title": "Shakedown Sunday",
-"venue": "Heist Brewery and Barrel Arts",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Dgd-Nrmp2Zv/",
-"time": "13:00",
-"title": "Christmas Market",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgd7Qwcjxvj/",
-"time": "13:00",
-"title": "Market Day",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Dfi1lAypzRw/",
-"time": "13:00",
-"title": "Market Days (final market of the year)",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0ObLlG78p/",
-"time": "13:00",
-"title": "Winter Pop Up Market",
-"venue": "Middle James Brewing Company"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsuwnhJeWD/",
-"time": "13:00",
-"title": "Canes Watch Party",
-"venue": "The Chamber by Wooden Robot"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgps20lh_P1/",
-"time": "14:00",
-"title": "Food Truck: Dumpling Girls",
-"venue": "Primal Brewery"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfIs2p8H35e/",
-"time": "15:00",
-"title": "Live Music Sunday featuring Crystal Fountains",
-"venue": "Free Range Brewing",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0ObLlG78p/",
-"time": "15:00",
-"title": "Live Music with Miles Mann",
-"venue": "Middle James Brewing Company"
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgp7GxtgDZD/",
-"time": "15:00",
-"title": "Photos with Santa and Mrs. Claus",
-"venue": "Resident Culture"
-},
-{
-"cat": "comedy_open_mic",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgGaE95HdvJ/",
-"time": "15:00",
-"title": "Open Mic Afternoons",
-"venue": "The Print Shop",
-"weekly": true
-},
-{
-"cat": "fundraiser_community",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg2i4zbCKGO/",
-"time": "15:00",
-"title": "Toy Delivery Mini Truck Procession",
-"venue": "Triple C Brewing Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgc8f-mFc1A/",
-"time": "15:00",
-"title": "Food Truck: Frankenburgers",
-"venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgqwZxXiIJw/",
-"time": "16:00",
-"title": "Haute Street Food truck",
-"venue": "Birdsong Brewing Co."
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0TcTVhWJT/",
-"time": "16:00",
-"title": "Ugly Sweater Competition",
-"venue": "Brewers at 4001 Yancey"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Dfn7y5RJrQW/",
-"time": "16:00",
-"title": "Sunday Brew & Boil with Topsail Steamer",
-"venue": "King Canary Brewing",
-"weekly": true
-},
-{
-"cat": "class_workshop",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaaYvon8PL/",
-"time": "17:00",
-"title": "Pottery Class",
-"venue": "NoDa Brewing Company"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfAtOljNCm8/",
-"time": "18:00",
-"title": "Jazz Jam",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/De9qKapF99U/",
-"time": "18:00",
-"title": "Early Bird Trivia",
-"venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeEjtFfDhG0/",
-"time": "20:20",
-"title": "Panthers vs Lions Sunday Night Football",
-"venue": "Triple C Brewing Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DekYrhpSJ0M/",
-"title": "S'mores Rim Sunday",
-"venue": "Armored Cow Brewing Co.",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeIfXnnAC7B/",
-"title": "$6 Mimosas",
-"venue": "Birdsong Brewing Co.",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfSho8kFk34/",
-"title": "$10 Limoncello Spritz",
-"venue": "Cabarrus Brewing Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfSho8kFk34/",
-"title": "$5 Mimosas",
-"venue": "Cabarrus Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfSho8kFk34/",
-"title": "Sunday Supper Lasagna",
-"venue": "Cabarrus Brewing Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeIALN6IG-1/",
-"title": "$10 Cocktails, $8 Appetizers & $20 Mimosa Bottles",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfOJoEIIH5n/",
-"title": "NFL Sundays",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgp8z06kYCN/",
-"title": "Sunday Specials",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Dd4Jal4JiPR/",
-"title": "Sunday Wine and Scotch Specials",
-"venue": "Divine Barrel Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/De98tbQtDu7/",
-"title": "NFL Sunday",
-"venue": "Edge City Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeJ4r_YF8kT/",
-"title": "Sunday Pints, Brunch Drinks & To-Go Specials",
-"venue": "Eleven Lakes Brewing Company",
-"weekly": true
-},
-{
-"cat": "movie_night",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfQE2nRPVZ_/",
-"title": "Sunday Movie Double Feature",
-"venue": "Heist Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgpixQ8lfTy/",
-"title": "Mimosa Flights",
-"venue": "Hoptown Brewing Company"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgpixQ8lfTy/",
-"title": "NFL Sunday",
-"venue": "Hoptown Brewing Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgd7Qwcjxvj/",
-"title": "The Bite",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Deo_IxfxCVf/",
-"title": "White Duck Taco Sunday Lunch",
-"venue": "Lenny Boy Brewing Co.",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgicjMNoCKp/",
-"title": "Panthers Football Watch Party",
-"venue": "Lost Worlds Brewing Company"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgrBhLSgPGi/",
-"title": "Sunday Mimosa & Bloody Mary Specials",
-"venue": "Lost Worlds Brewing Company"
-},
-{
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaLPWDkSIB/",
-"title": "Holiday Market",
-"venue": "Middle James Brewing Company"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Sports All Day",
-"venue": "Middle James Brewing Company",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DeFVzMsIYoG/",
-"title": "NFL Football",
-"venue": "Neoteric Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeozTCwOqxM/",
-"title": "Sunday Match Day Watch Party",
-"venue": "Off The Tracks Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/DfxcraVppIV/",
-"title": "Bills Game Watch",
-"venue": "Old Armor Beer Company",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeHh9V7kar6/",
-"title": "Game Day on the Big Screen",
-"venue": "Pilot Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DerdOhoEYtq/",
-"title": "Soulful Sunday Specials",
-"venue": "Pilot Brewing",
-"weekly": true
-},
-{
-"cat": "class_workshop",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgVGiO_QFZ6/",
-"title": "Learn Music Legends",
-"venue": "Primal Brewery"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeFDtGiBY3d/",
-"title": "Football Sundays Bloody Mary",
-"venue": "Replay Brewing",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dd9QUI5kTvs/",
-"title": "Pizza & Wings",
-"venue": "Royal Bliss Brewing Co.",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfsCgXXlLSf/",
-"title": "NFL Sunday Specials",
-"venue": "Salud Cerveceria",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgbVVozxIFN/",
-"title": "Gameday Pitchers & Mimosas",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeWt0TTCKgf/",
-"title": "$1 Off All Pints Sundays",
-"venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsuwnhJeWD/",
-"title": "$5 Czech Check Pilsner",
-"venue": "The Chamber by Wooden Robot"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsuwnhJeWD/",
-"title": "Deejai Thai Food Truck",
-"venue": "The Chamber by Wooden Robot"
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsuwnhJeWD/",
-"title": "Football Sunday",
-"venue": "The Chamber by Wooden Robot",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeABr3uDPJo/",
-"title": "Sunday Ticket",
-"venue": "The Olde Mecklenburg Brewery & Biergarten",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfxK5eSDtlI/",
-"title": "Sunday Funday Football",
-"venue": "Traust Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeHVI-wEXba/",
-"title": "Football Sundays",
-"venue": "Wooden Robot Brewery",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-14",
@@ -1133,7 +259,7 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2026-12-14",
-"link": "https://www.instagram.com/p/DeFVKGpGCDB/",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
 "title": "Monday Drink Specials",
 "venue": "760 Craft Works",
 "weekly": true
@@ -1205,7 +331,7 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2026-12-14",
-"link": "https://www.instagram.com/p/DeFYp-_vR_n/",
+"link": "https://www.instagram.com/p/Dg5sTxIyFUs/",
 "title": "Mug Monday",
 "venue": "Heist Brewery",
 "weekly": true
@@ -1407,6 +533,16 @@
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-15",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
+"time": "17:00",
+"title": "Food Truck: Sabor Vinotinto",
+"venue": "760 Craft Works",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-15",
 "link": "https://www.instagram.com/p/DfPhAI4j6WB/",
 "time": "17:00",
 "title": "Sully's Steamers",
@@ -1495,6 +631,17 @@
 "cat": "fitness_run_club",
 "city": "charlotte",
 "date": "2026-12-15",
+"featured": true,
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"time": "18:15",
+"title": "Neoteric Run Club",
+"venue": "Neoteric Brewing",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "charlotte",
+"date": "2026-12-15",
 "link": "https://www.instagram.com/p/DeKtQHJiTME/",
 "time": "18:30",
 "title": "Run Club",
@@ -1544,17 +691,6 @@
 "cat": "fitness_run_club",
 "city": "charlotte",
 "date": "2026-12-15",
-"featured": true,
-"link": "https://www.instagram.com/p/DeJpOiOox5V/",
-"time": "18:30",
-"title": "Run Club",
-"venue": "Neoteric Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2026-12-15",
 "link": "https://www.instagram.com/p/DeABr3uDPJo/",
 "time": "18:30",
 "title": "Run Club",
@@ -1585,7 +721,7 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2026-12-15",
-"link": "https://www.instagram.com/p/DeczS7bmLnP/",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
 "time": "19:00",
 "title": "General Knowledge Trivia",
 "venue": "760 Craft Works",
@@ -2109,9 +1245,9 @@
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-16",
-"link": "https://www.instagram.com/p/Df48_X4INr_/",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
 "time": "17:00",
-"title": "Five Little Birds Food Truck",
+"title": "Food Truck: Chef Kenny's Kitchen",
 "venue": "760 Craft Works",
 "weekly": true
 },
@@ -2133,6 +1269,16 @@
 "time": "17:00",
 "title": "Prime Rib Night",
 "venue": "Lake Wylie Brewing Co."
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-16",
+"featured": true,
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"time": "17:00",
+"title": "Food Truck: Viva Taco Sabor",
+"venue": "Neoteric Brewing"
 },
 {
 "cat": "food_truck_food_special",
@@ -2235,7 +1381,7 @@
 "cat": "fitness_run_club",
 "city": "charlotte",
 "date": "2026-12-16",
-"link": "https://www.instagram.com/p/Dd7HXj_GIqn/",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
 "time": "18:30",
 "title": "Full Pond Run Club",
 "venue": "760 Craft Works",
@@ -2412,7 +1558,7 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2026-12-16",
-"link": "https://www.instagram.com/p/Dd7HXj_GIqn/",
+"link": "https://www.instagram.com/p/Dg6BCiZGF-T/",
 "time": "19:00",
 "title": "Music Bingo",
 "venue": "760 Craft Works",
@@ -2551,11 +1697,10 @@
 "city": "charlotte",
 "date": "2026-12-16",
 "featured": true,
-"link": "https://www.instagram.com/p/DeFVzMsIYoG/",
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
 "time": "19:00",
-"title": "Trivia",
-"venue": "Neoteric Brewing",
-"weekly": true
+"title": "Holiday Trivia",
+"venue": "Neoteric Brewing"
 },
 {
 "cat": "trivia_games",
@@ -3749,6 +2894,16 @@
 "weekly": true
 },
 {
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-18",
+"featured": true,
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"time": "16:00",
+"title": "Food Truck: Mlbzzz Burrito",
+"venue": "Neoteric Brewing"
+},
+{
 "cat": "other",
 "city": "charlotte",
 "date": "2026-12-18",
@@ -4248,6 +3403,15 @@
 "venue": "Edge City Brewery"
 },
 {
+"cat": "class_workshop",
+"city": "charlotte",
+"date": "2026-12-19",
+"link": "https://www.instagram.com/p/Dg5JobQDBp3/",
+"time": "14:00",
+"title": "Holiday Chocolate Bark Making Class with Cassinelli's Chocolates",
+"venue": "Eleven Lakes Brewing Company"
+},
+{
 "cat": "fundraiser_community",
 "city": "charlotte",
 "date": "2026-12-19",
@@ -4479,6 +3643,15 @@
 "title": "Saturday football viewing",
 "venue": "Lore Brewing Company",
 "weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-19",
+"featured": true,
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"title": "College Football on the TVs",
+"venue": "Neoteric Brewing"
 },
 {
 "cat": "drink_special",
@@ -4953,10 +4126,9 @@
 "city": "charlotte",
 "date": "2026-12-20",
 "featured": true,
-"link": "https://www.instagram.com/p/DeFVzMsIYoG/",
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
 "title": "NFL Football",
-"venue": "Neoteric Brewing",
-"weekly": true
+"venue": "Neoteric Brewing"
 },
 {
 "cat": "sports_viewing",
@@ -7212,6 +6384,17 @@
 "weekly": true
 },
 {
+"cat": "other",
+"city": "charlotte",
+"date": "2026-12-24",
+"featured": true,
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"time": "18:30",
+"title": "Book Club",
+"venue": "Neoteric Brewing",
+"weekly": true
+},
+{
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2026-12-24",
@@ -8328,6 +7511,176 @@
 "weekly": true
 },
 {
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeUMXNIjDJ8/",
+"time": "10:00",
+"title": "Sunday Funday Brunch",
+"venue": "Gilde Brewery",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeUYprCN7ly/",
+"time": "10:00",
+"title": "World Famous Heist Brunch Buffet",
+"venue": "Heist Brewery",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgF4-eslVNA/",
+"time": "10:30",
+"title": "Yoga by Om",
+"venue": "Amor Artis Brewing",
+"weekly": true
+},
+{
+"cat": "class_workshop",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfQA3ZfHyAh/",
+"time": "11:15",
+"title": "Free Figure Drawing",
+"venue": "Free Range Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dd9PBp_jT-f/",
+"time": "11:30",
+"title": "Mahjong",
+"venue": "NoDa Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfqauvWDhwh/",
+"time": "12:00",
+"title": "Praise Cheeses food truck",
+"venue": "Burial Beer Co. Charlotte Taproom",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeDGzuhx9Dp/",
+"time": "12:00",
+"title": "Panthers Sunday Night Football Watch Party",
+"venue": "HopFly Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfP_vXvG3HD/",
+"time": "12:00",
+"title": "Cornhole",
+"venue": "Lake Norman Brewery",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeW6leTx5nO/",
+"time": "12:00",
+"title": "Sunday Football",
+"venue": "Lore Brewing Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeXFemyRN06/",
+"time": "12:00",
+"title": "Sunday Pitcher and Mimosa Specials",
+"venue": "Slow Play Brewing",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeKTcLrka9V/",
+"time": "12:00",
+"title": "Rooftop Yoga",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/De6xJgeCA1L/",
+"time": "12:00",
+"title": "Izzy's GameDay Specials & $1.25 Wings",
+"venue": "Triple C Brewing Company",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeXFq-2FAl5/",
+"time": "13:00",
+"title": "Sunday Funday Football",
+"venue": "Americana Beer Company",
+"weekly": true
+},
+{
+"cat": "live_music",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dechyl3B88G/",
+"time": "13:00",
+"title": "Shakedown Sunday",
+"venue": "Heist Brewery and Barrel Arts",
+"weekly": true
+},
+{
+"cat": "live_music",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfIs2p8H35e/",
+"time": "15:00",
+"title": "Live Music Sunday featuring Crystal Fountains",
+"venue": "Free Range Brewing",
+"weekly": true
+},
+{
+"cat": "comedy_open_mic",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgGaE95HdvJ/",
+"time": "15:00",
+"title": "Open Mic Afternoons",
+"venue": "The Print Shop",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/Dfn7y5RJrQW/",
+"time": "16:00",
+"title": "Sunday Brew & Boil with Topsail Steamer",
+"venue": "King Canary Brewing",
+"weekly": true
+},
+{
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-27",
@@ -8335,6 +7688,99 @@
 "time": "16:00",
 "title": "Food Truck: Tigers Halal",
 "venue": "Vaulted Oak Brewing"
+},
+{
+"cat": "live_music",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfAtOljNCm8/",
+"time": "18:00",
+"title": "Jazz Jam",
+"venue": "Slow Play Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/De9qKapF99U/",
+"time": "18:00",
+"title": "Early Bird Trivia",
+"venue": "Sweet Union Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeEjtFfDhG0/",
+"time": "20:20",
+"title": "Panthers vs Lions Sunday Night Football",
+"venue": "Triple C Brewing Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DekYrhpSJ0M/",
+"title": "S'mores Rim Sunday",
+"venue": "Armored Cow Brewing Co.",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeIfXnnAC7B/",
+"title": "$6 Mimosas",
+"venue": "Birdsong Brewing Co.",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfSho8kFk34/",
+"title": "$10 Limoncello Spritz",
+"venue": "Cabarrus Brewing Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfSho8kFk34/",
+"title": "$5 Mimosas",
+"venue": "Cabarrus Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfSho8kFk34/",
+"title": "Sunday Supper Lasagna",
+"venue": "Cabarrus Brewing Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeIALN6IG-1/",
+"title": "$10 Cocktails, $8 Appetizers & $20 Mimosa Bottles",
+"venue": "Club West Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeW4S6bCIH-/",
+"title": "NFL Sunday Viewing",
+"venue": "Club West Brewing",
+"weekly": true
 },
 {
 "cat": "sports_viewing",
@@ -8345,6 +7791,60 @@
 "venue": "Club West Brewing"
 },
 {
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/Dd4Jal4JiPR/",
+"title": "Sunday Wine and Scotch Specials",
+"venue": "Divine Barrel Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/De98tbQtDu7/",
+"title": "NFL Sunday",
+"venue": "Edge City Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeJ4r_YF8kT/",
+"title": "Sunday Pints, Brunch Drinks & To-Go Specials",
+"venue": "Eleven Lakes Brewing Company",
+"weekly": true
+},
+{
+"cat": "movie_night",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfQE2nRPVZ_/",
+"title": "Sunday Movie Double Feature",
+"venue": "Heist Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dd1cBezFT8N/",
+"title": "Mimosa Flights",
+"venue": "Hoptown Brewing Company",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DerJgx-le1G/",
+"title": "NFL on the TVs",
+"venue": "Hoptown Brewing Company",
+"weekly": true
+},
+{
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2026-12-27",
@@ -8353,12 +7853,193 @@
 "venue": "King Canary Brewing"
 },
 {
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Deo_IxfxCVf/",
+"title": "White Duck Taco Sunday Lunch",
+"venue": "Lenny Boy Brewing Co.",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeHTXIAAEjw/",
+"title": "Sunday Mimosa & Bloody Mary Specials",
+"venue": "Lost Worlds Brewing Company",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
+"title": "Sports All Day",
+"venue": "Middle James Brewing Company",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DeFVzMsIYoG/",
+"title": "NFL Football",
+"venue": "Neoteric Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeozTCwOqxM/",
+"title": "Sunday Match Day Watch Party",
+"venue": "Off The Tracks Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/DfxcraVppIV/",
+"title": "Bills Game Watch",
+"venue": "Old Armor Beer Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgHDHmhlvUV/",
+"title": "$5 Mimosas",
+"venue": "Percent Tap House",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfCuDsTli6w/",
+"title": "NFL Sunday",
+"venue": "Percent Tap House",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeHh9V7kar6/",
+"title": "Game Day on the Big Screen",
+"venue": "Pilot Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DerdOhoEYtq/",
+"title": "Soulful Sunday Specials",
+"venue": "Pilot Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeFDtGiBY3d/",
+"title": "Football Sundays Bloody Mary",
+"venue": "Replay Brewing",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dd9QUI5kTvs/",
+"title": "Pizza & Wings",
+"venue": "Royal Bliss Brewing Co.",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfsCgXXlLSf/",
+"title": "NFL Sunday Specials",
+"venue": "Salud Cerveceria",
+"weekly": true
+},
+{
 "cat": "sports_viewing",
 "city": "charlotte",
 "date": "2026-12-27",
 "link": "https://www.instagram.com/p/DgbVVozxIFN/",
 "title": "Gameday Pitchers & Mimosas",
 "venue": "Slow Play Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeWt0TTCKgf/",
+"title": "$1 Off All Pints Sundays",
+"venue": "Sweet Union Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeKTcLrka9V/",
+"title": "$5 I'm Walkin' Here Italian Style Pilsner",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dd4uWejFnNl/",
+"title": "Football Sundays",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeKTcLrka9V/",
+"title": "NFL Sunday Ticket",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeABr3uDPJo/",
+"title": "Sunday Ticket",
+"venue": "The Olde Mecklenburg Brewery & Biergarten",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfxK5eSDtlI/",
+"title": "Sunday Funday Football",
+"venue": "Traust Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeHVI-wEXba/",
+"title": "Football Sundays",
+"venue": "Wooden Robot Brewery",
 "weekly": true
 },
 {
@@ -8461,6 +8142,15 @@
 "venue": "Middle James Brewing Company"
 },
 {
+"cat": "market_vendor",
+"city": "charlotte",
+"date": "2026-12-31",
+"link": "https://www.instagram.com/p/Dg5NKgbCGhQ/",
+"time": "12:00",
+"title": "Moontime Market Widespread Panic NYE Pre-Party",
+"venue": "Triple C Brewing Company"
+},
+{
 "cat": "festival_party",
 "city": "charlotte",
 "date": "2026-12-31",
@@ -8486,6 +8176,15 @@
 "time": "15:00",
 "title": "Widespread Panic Pre-Party: Josh Daniels",
 "venue": "Vaulted Oak Brewing"
+},
+{
+"cat": "festival_party",
+"city": "charlotte",
+"date": "2026-12-31",
+"link": "https://www.instagram.com/p/Dg6DhUWvCro/",
+"time": "17:00",
+"title": "New Year's Eve Party with DJ Stampede",
+"venue": "Old Armor Beer Company"
 },
 {
 "cat": "food_truck_food_special",
@@ -8600,474 +8299,14 @@
 "venue": "Edge City Brewery"
 },
 {
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "09:00",
-"title": "Crooked Can Farmers Market",
-"venue": "Crooked Can Minneola"
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/Df58htkoc3O/",
-"time": "09:00",
-"title": "The Crooked Can Farmers Market",
-"venue": "Crooked Can Winter Garden",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "09:45",
-"title": "Class with Pure Barre",
-"venue": "Crooked Can Minneola"
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsYh-WoCph/",
-"time": "10:30",
-"title": "Namaste for a Beer Yoga",
-"venue": "Deviant Wolfe Brewing"
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "11:00",
-"title": "Live Music: RJ Reich",
-"venue": "Crooked Can Minneola"
-},
-{
-"cat": "fundraiser_community",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "11:00",
-"title": "2nd Sunday Rescue with Our Cause 4 Paws Rescue",
-"venue": "Crooked Can Winter Garden"
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaUQeARJpq/",
-"time": "11:00",
-"title": "Annual Holiday Market",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeWwRDjoJR4/",
-"time": "11:00",
-"title": "Sunday Brunch",
-"venue": "Redlight Redlight Brewpub",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DfqPieyh9WC/",
-"time": "11:30",
-"title": "K-Pop Christmas",
-"venue": "À La Cart SoDo District"
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfueSGzCO6o/",
-"time": "12:00",
-"title": "Cheeky Christmas Market",
-"venue": "Hourglass Brewing"
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgszl6ppOCm/",
-"time": "12:00",
-"title": "Xmas Market",
-"venue": "Hourglass Brewing"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://ivanhoeparkbrewing.com/event/lenador-argentinian-grill-38/",
-"time": "12:00",
-"title": "Food truck: Lenador Argentinian Grill",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeuA-EflGEY/",
-"time": "12:00",
-"title": "Hoppy Trails Run Club",
-"venue": "Little Wekiva Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgselBxxSCP/",
-"time": "12:00",
-"title": "Bottomless Mimosas",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgnFg6KxaQA/",
-"time": "12:00",
-"title": "Cluckerz Chicken",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgselBxxSCP/",
-"time": "12:00",
-"title": "Food Truck: Heavenly Flavors",
-"venue": "Toll Road Brewing Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DeExaNqDguc/",
-"time": "12:00",
-"title": "Sunday Brunch",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/DfQUi7VOD2o/",
-"time": "13:00",
-"title": "Ivanhoe Village Farmers Market",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeuA-EflGEY/",
-"time": "13:00",
-"title": "Blissful Balance Yoga on Tap",
-"venue": "Little Wekiva Brewery",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/Dgk5ghMprtz/",
-"time": "13:00",
-"title": "All is Merry in the Mug Club Holiday Party",
-"venue": "RockPit Brewing & Distilling"
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/reel/DgnSQXdh4Ik/",
-"time": "13:00",
-"title": "Bonsai Bar",
-"venue": "RockPit Brewing & Distilling"
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/DgqKcmZTgLB/",
-"time": "13:00",
-"title": "Bottomless Mimosas",
-"venue": "Windermere Brewing Company",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "14:00",
-"title": "Live Music: Harrison Davis",
-"venue": "Crooked Can Winter Garden"
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsYh-WoCph/",
-"time": "14:00",
-"title": "Cozy Craft Club",
-"venue": "Deviant Wolfe Brewing"
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DfSQsymiHvQ/",
-"time": "14:00",
-"title": "Paint 'n' Sip with Adventures on Tap",
-"venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://ivanhoeparkbrewing.com/event/sip-paint/",
-"time": "14:00",
-"title": "Sip & Paint",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "class_workshop",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgbMUMDy0Cq/",
-"time": "14:00",
-"title": "Cookie Decorating Class",
-"venue": "À La Cart Milk District"
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "15:00",
-"title": "Live Music: Tanner Keegan",
-"venue": "Crooked Can Minneola"
-},
-{
 "cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgszl6ppOCm/",
-"time": "15:00",
-"title": "Bingo",
-"venue": "Hourglass Brewing"
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgqah6pk2ik/",
-"time": "15:30",
-"title": "Live Music: Duke Gaffney",
-"venue": "Crooked Can Winter Garden"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgn7jnIAqv6/",
-"time": "16:00",
-"title": "Spells & Pours",
-"venue": "Gravity Taproom"
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeuGs5tiRFS/",
-"time": "17:00",
-"title": "Sanford Witches Ride",
-"venue": "Deviant Wolfe Brewing",
+"city": "charlotte",
+"date": "2027-01-06",
+"link": "https://www.instagram.com/p/DgnLAjJCGVn/",
+"time": "19:00",
+"title": "Themed Trivia: Friends",
+"venue": "Triple C Brewing Company",
 "weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeEzUHtDAr1/",
-"time": "17:00",
-"title": "Wing Nite",
-"venue": "NYBP Orlando",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/De0DwLFlFyA/",
-"title": "Sunday NFL with Sunday Specials",
-"venue": "Celebration Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DdyuIbZj95j/",
-"title": "$2 Off Mimosas",
-"venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgsYh-WoCph/",
-"title": "Mug Club Day",
-"venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DdyuIbZj95j/",
-"title": "Sunday Football on the Big Screen",
-"venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgVMPAIi3mP/",
-"title": "Shawn Farewell Shift & NFL Sunday",
-"venue": "GB's Bottle Shop",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Ivanhoe Village Farmers Market",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://ivanhoeparkbrewing.com/event/case-of-the-sundays-8/",
-"title": "Case Of The Sundays",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dfe4wpvkw7G/",
-"title": "NFL Football On All Day",
-"venue": "Little Wekiva Brewery",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DeEzUHtDAr1/",
-"title": "Bills Game Day $3 Gamedays",
-"venue": "NYBP Orlando",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg0SEiqjL8A/",
-"title": "Countdown to Christmas Brunch #2 - North Pole Week",
-"venue": "NYBP Orlando"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dg22P1fDDJ_/",
-"title": "Countdown to Christmas Holiday Brunch",
-"venue": "NYBP Orlando"
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/reel/DgnSQXdh4Ik/",
-"title": "NFL Games",
-"venue": "RockPit Brewing & Distilling"
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/reel/DeDqmFHNFmw/",
-"title": "Sunday Football",
-"venue": "RockPit Brewing & Distilling",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/DdzJh2ZxajX/",
-"title": "Funday Football Sunday",
-"venue": "The Commission Beer Chamber",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgselBxxSCP/",
-"title": "Build Your Own Bloody Marys",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/reel/DgqKcmZTgLB/",
-"title": "Food Truck: Olive & Feta",
-"venue": "Windermere Brewing Company"
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2026-12-13",
-"featured": true,
-"link": "https://www.instagram.com/p/DgYl3xUpfxx/",
-"title": "K-Pop Christmas Market",
-"venue": "À La Cart Milk District"
 },
 {
 "cat": "live_music",
@@ -9093,11 +8332,19 @@
 "cat": "fitness_run_club",
 "city": "orlando",
 "date": "2026-12-14",
-"link": "https://www.instagram.com/p/DdzlDgDgiYm/",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
+"time": "18:00",
+"title": "Holiday Magic Bike Ride",
+"venue": "Dees Brothers Brewery"
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2026-12-14",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
 "time": "18:30",
 "title": "Run Club",
-"venue": "Gravity Taproom",
-"weekly": true
+"venue": "Gravity Taproom"
 },
 {
 "cat": "fitness_run_club",
@@ -9122,11 +8369,10 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2026-12-14",
-"link": "https://www.instagram.com/p/DdzlDgDgiYm/",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
 "time": "19:00",
 "title": "ChessBar",
-"venue": "Gravity Taproom",
-"weekly": true
+"venue": "Gravity Taproom"
 },
 {
 "cat": "trivia_games",
@@ -9167,6 +8413,16 @@
 "link": "https://www.instagram.com/p/DgGhoFRB9eg/",
 "time": "19:00",
 "title": "Holiday Movie Mondays: The Santa Clause",
+"venue": "À La Cart SoDo District"
+},
+{
+"cat": "movie_night",
+"city": "orlando",
+"date": "2026-12-14",
+"featured": true,
+"link": "https://www.instagram.com/reel/Dg6C8RHB7eH/",
+"time": "19:00",
+"title": "Movie Monday: The Santa Clause",
 "venue": "À La Cart SoDo District"
 },
 {
@@ -9254,16 +8510,6 @@
 "weekly": true
 },
 {
-"cat": "movie_night",
-"city": "orlando",
-"date": "2026-12-14",
-"featured": true,
-"link": "https://www.instagram.com/p/DgSdDRShDYC/",
-"title": "Free Movie Monday: The Santa Clause",
-"venue": "À La Cart SoDo District",
-"weekly": true
-},
-{
 "cat": "drink_special",
 "city": "orlando",
 "date": "2026-12-15",
@@ -9313,6 +8559,15 @@
 "title": "Run Club for MFers That Don't Run",
 "venue": "Gravity Taproom",
 "weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2026-12-15",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
+"time": "19:00",
+"title": "Trivia with Enchanted Brewing",
+"venue": "Gravity Taproom"
 },
 {
 "cat": "trivia_games",
@@ -9380,15 +8635,6 @@
 "link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
 "title": "Tabletop Tuesday",
 "venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-15",
-"link": "https://www.instagram.com/p/Dd1_kChD5Oe/",
-"title": "Trivia Night Returns",
-"venue": "Gravity Taproom",
 "weekly": true
 },
 {
@@ -9538,6 +8784,15 @@
 "weekly": true
 },
 {
+"cat": "class_workshop",
+"city": "orlando",
+"date": "2026-12-16",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
+"time": "19:00",
+"title": "Hat Making Class",
+"venue": "Gravity Taproom"
+},
+{
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2026-12-16",
@@ -9672,7 +8927,7 @@
 "cat": "drink_special",
 "city": "orlando",
 "date": "2026-12-16",
-"link": "https://www.instagram.com/p/Dfx23H0jmNe/",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
 "title": "Wine Down Wednesday",
 "venue": "Gravity Taproom",
 "weekly": true
@@ -9843,11 +9098,10 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2026-12-17",
-"link": "https://www.instagram.com/p/DdzlDgDgiYm/",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
 "time": "19:00",
 "title": "Music Bingo",
-"venue": "Gravity Taproom",
-"weekly": true
+"venue": "Gravity Taproom"
 },
 {
 "cat": "comedy_open_mic",
@@ -10120,6 +9374,15 @@
 "weekly": true
 },
 {
+"cat": "festival_party",
+"city": "orlando",
+"date": "2026-12-19",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
+"time": "11:00",
+"title": "Cookies & Milk with Santa and Mrs. Claus",
+"venue": "Dees Brothers Brewery"
+},
+{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-19",
@@ -10270,6 +9533,15 @@
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-20",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
+"time": "11:00",
+"title": "Sunday Brunch",
+"venue": "Dees Brothers Brewery"
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-20",
 "link": "https://www.instagram.com/p/DeWwRDjoJR4/",
 "time": "11:00",
 "title": "Sunday Brunch",
@@ -10360,6 +9632,15 @@
 "weekly": true
 },
 {
+"cat": "festival_party",
+"city": "orlando",
+"date": "2026-12-20",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
+"time": "14:00",
+"title": "Santa Paws Howladay Party",
+"venue": "Dees Brothers Brewery"
+},
+{
 "cat": "class_workshop",
 "city": "orlando",
 "date": "2026-12-20",
@@ -10379,14 +9660,13 @@
 "venue": "Hourglass Brewing"
 },
 {
-"cat": "trivia_games",
+"cat": "festival_party",
 "city": "orlando",
 "date": "2026-12-20",
-"link": "https://www.instagram.com/p/DdzlDgDgiYm/",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
 "time": "16:00",
-"title": "Spells & Pours",
-"venue": "Gravity Taproom",
-"weekly": true
+"title": "Santa Crawl",
+"venue": "Dees Brothers Brewery"
 },
 {
 "cat": "fitness_run_club",
@@ -10417,6 +9697,15 @@
 "time": "17:00",
 "title": "End of Year Book Club Holiday Party",
 "venue": "À La Cart SoDo District"
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2026-12-20",
+"link": "https://www.instagram.com/p/Dg59HjFgOzh/",
+"time": "18:00",
+"title": "Spells & Pours - Commander Night",
+"venue": "Gravity Taproom"
 },
 {
 "cat": "festival_party",
@@ -10656,6 +9945,16 @@
 "venue": "À La Cart SoDo District"
 },
 {
+"cat": "movie_night",
+"city": "orlando",
+"date": "2026-12-21",
+"featured": true,
+"link": "https://www.instagram.com/reel/Dg6C8RHB7eH/",
+"time": "19:00",
+"title": "Movie Monday: Elf",
+"venue": "À La Cart SoDo District"
+},
+{
 "cat": "live_music",
 "city": "orlando",
 "date": "2026-12-21",
@@ -10728,16 +10027,6 @@
 "link": "https://www.instagram.com/reel/De-VU4FSx6z/",
 "title": "Piacere Pizza BOGO Cheese Pizzas",
 "venue": "À La Cart Milk District",
-"weekly": true
-},
-{
-"cat": "movie_night",
-"city": "orlando",
-"date": "2026-12-21",
-"featured": true,
-"link": "https://www.instagram.com/p/DgSdDRShDYC/",
-"title": "Free Movie Monday: Elf",
-"venue": "À La Cart SoDo District",
 "weekly": true
 },
 {
@@ -11598,6 +10887,56 @@
 "weekly": true
 },
 {
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfC4hXcERAK/",
+"time": "09:00",
+"title": "Crooked Can Farmers Market",
+"venue": "Crooked Can Minneola",
+"weekly": true
+},
+{
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/Df58htkoc3O/",
+"time": "09:00",
+"title": "The Crooked Can Farmers Market",
+"venue": "Crooked Can Winter Garden",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
+"time": "10:30",
+"title": "Namaste for a Beer Yoga",
+"venue": "Deviant Wolfe Brewing",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dg5sAVqj2-y/",
+"time": "11:00",
+"title": "Sunday Brunch",
+"venue": "Dees Brothers Brewery",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeWwRDjoJR4/",
+"time": "11:00",
+"title": "Sunday Brunch",
+"venue": "Redlight Redlight Brewpub",
+"weekly": true
+},
+{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-27",
@@ -11605,6 +10944,49 @@
 "time": "12:00",
 "title": "Food truck: Lenador Argentinian Grill",
 "venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeuA-EflGEY/",
+"time": "12:00",
+"title": "Hoppy Trails Run Club",
+"venue": "Little Wekiva Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
+"time": "12:00",
+"title": "Bottomless Mimosas",
+"venue": "Toll Road Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DgnFg6KxaQA/",
+"time": "12:00",
+"title": "Cluckerz Chicken",
+"venue": "Toll Road Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DeExaNqDguc/",
+"time": "12:00",
+"title": "Sunday Brunch",
+"venue": "Toll Road Brewing Company",
 "weekly": true
 },
 {
@@ -11620,10 +11002,40 @@
 "cat": "market_vendor",
 "city": "orlando",
 "date": "2026-12-27",
-"link": "https://ivanhoeparkbrewing.com/event/ivanhoe-village-farmers-market-10/",
+"link": "https://www.instagram.com/reel/DfQUi7VOD2o/",
 "time": "13:00",
 "title": "Ivanhoe Village Farmers Market",
-"venue": "Ivanhoe Park Brewing Co",
+"venue": "Ivanhoe Park Lager House",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeuA-EflGEY/",
+"time": "13:00",
+"title": "Blissful Balance Yoga on Tap",
+"venue": "Little Wekiva Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/DesJLyyqnGu/",
+"time": "13:00",
+"title": "Bottomless Mimosas",
+"venue": "Windermere Brewing Company",
+"weekly": true
+},
+{
+"cat": "class_workshop",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DfSQsymiHvQ/",
+"time": "14:00",
+"title": "Paint 'n' Sip with Adventures on Tap",
+"venue": "Deviant Wolfe Brewing",
 "weekly": true
 },
 {
@@ -11636,6 +11048,81 @@
 "venue": "Hourglass Brewing"
 },
 {
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DdzlDgDgiYm/",
+"time": "16:00",
+"title": "Spells & Pours",
+"venue": "Gravity Taproom",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeuGs5tiRFS/",
+"time": "17:00",
+"title": "Sanford Witches Ride",
+"venue": "Deviant Wolfe Brewing",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeEzUHtDAr1/",
+"time": "17:00",
+"title": "Wing Nite",
+"venue": "NYBP Orlando",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/De0DwLFlFyA/",
+"title": "Sunday NFL with Sunday Specials",
+"venue": "Celebration Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DdyuIbZj95j/",
+"title": "$2 Off Mimosas",
+"venue": "Deviant Wolfe Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
+"title": "Mug Club Day",
+"venue": "Deviant Wolfe Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DdyuIbZj95j/",
+"title": "Sunday Football on the Big Screen",
+"venue": "Deviant Wolfe Brewing",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgVMPAIi3mP/",
+"title": "Shawn Farewell Shift & NFL Sunday",
+"venue": "GB's Bottle Shop",
+"weekly": true
+},
+{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2026-12-27",
@@ -11644,12 +11131,68 @@
 "venue": "Ivanhoe Park Brewing Co"
 },
 {
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgaigsJTn9k/",
+"title": "Ivanhoe Village Farmers Market",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
 "cat": "drink_special",
 "city": "orlando",
 "date": "2026-12-27",
 "link": "https://ivanhoeparkbrewing.com/event/case-of-the-sundays-10/",
 "title": "Case Of The Sundays",
 "venue": "Ivanhoe Park Lager House",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dfe4wpvkw7G/",
+"title": "NFL Football On All Day",
+"venue": "Little Wekiva Brewery",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DeEzUHtDAr1/",
+"title": "Bills Game Day $3 Gamedays",
+"venue": "NYBP Orlando",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DeGSStLtiZd/",
+"title": "NFL Sunday",
+"venue": "RockPit Brewing & Distilling",
+"weekly": true
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/reel/DdzJh2ZxajX/",
+"title": "Funday Football Sunday",
+"venue": "The Commission Beer Chamber",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2026-12-27",
+"featured": true,
+"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
+"title": "Build Your Own Bloody Marys",
+"venue": "Toll Road Brewing Company",
 "weekly": true
 },
 {
@@ -12002,76 +11545,40 @@
 },
 {
 "cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "13:00",
-"title": "Tower 10 Tacos Food Truck",
-"venue": "Crooked Thumb Brewery",
+"city": "orlando",
+"date": "2027-01-06",
+"link": "https://ivanhoeparkbrewing.com/event/lenador-argentinian-grill-54/",
+"time": "12:00",
+"title": "Food truck: Lenador Argentinian Grill",
+"venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
 {
-"cat": "fundraiser_community",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgk82gPFsck/",
-"time": "13:00",
-"title": "Breaking Bread Community Potluck",
-"venue": "Deviant Libation",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgqnaMUIGRK/",
-"time": "13:00",
-"title": "PKTB Munch",
-"venue": "Deviant Libation"
-},
-{
-"cat": "sports_viewing",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgaQBMUxJnW/",
-"time": "13:00",
-"title": "Bucs vs Ravens",
-"venue": "Gulf Pine Brewing"
-},
-{
-"cat": "live_music",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "14:00",
-"title": "Apple Strudel Band Holiday Show",
-"venue": "Crooked Thumb Brewery"
-},
-{
-"cat": "live_music",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/Dgdf3Pgjq6V/",
+"cat": "drink_special",
+"city": "orlando",
+"date": "2027-01-06",
+"link": "https://ivanhoeparkbrewing.com/event/happy-hour-6-drafts-32/",
 "time": "16:00",
-"title": "LyriSmith",
-"venue": "Dented Keg Ale Works"
+"title": "Happy Hour $6 Drafts",
+"venue": "Ivanhoe Park Lager House",
+"weekly": true
 },
 {
-"cat": "festival_party",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgvAUW0vWLA/",
-"time": "16:30",
-"title": "Mug Club Chili Elephant",
-"venue": "Leaven Brewing"
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2027-01-06",
+"link": "https://ivanhoeparkbrewing.com/event/ipbco-run-club-11/",
+"title": "IPBCo Run Club",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
 },
 {
-"cat": "sports_viewing",
-"city": "tampa",
-"date": "2026-12-13",
-"link": "https://www.instagram.com/p/DgVataphDym/",
-"title": "NFL Sunday with Saucin Wings",
-"venue": "Wulfaven Brewing Company",
+"cat": "other",
+"city": "orlando",
+"date": "2027-01-06",
+"link": "https://ivanhoeparkbrewing.com/event/wine-stein-wednesday-11/",
+"title": "Wine & Stein Wednesday",
+"venue": "Ivanhoe Park Lager House",
 "weekly": true
 },
 {
@@ -12270,6 +11777,14 @@
 "title": "Bingo Thursday",
 "venue": "Dented Keg Ale Works",
 "weekly": true
+},
+{
+"cat": "fundraiser_community",
+"city": "tampa",
+"date": "2026-12-17",
+"link": "https://www.instagram.com/p/Dg5mBeajunP/",
+"title": "Christmas Charity Initiative: Stocking With Gifts",
+"venue": "Dented Keg Ale Works"
 },
 {
 "cat": "food_truck_food_special",
@@ -12726,6 +12241,26 @@
 "venue": "Dented Keg Ale Works"
 },
 {
+"cat": "food_truck_food_special",
+"city": "tampa",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgairGzITs8/",
+"time": "13:00",
+"title": "Tower 10 Tacos Food Truck",
+"venue": "Crooked Thumb Brewery",
+"weekly": true
+},
+{
+"cat": "fundraiser_community",
+"city": "tampa",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/Dgk82gPFsck/",
+"time": "13:00",
+"title": "Breaking Bread Community Potluck",
+"venue": "Deviant Libation",
+"weekly": true
+},
+{
 "cat": "live_music",
 "city": "tampa",
 "date": "2026-12-27",
@@ -12751,6 +12286,15 @@
 "time": "18:30",
 "title": "Toys, Tinsel, and Treason: A Christmas Mystery Dinner",
 "venue": "Wild Rover Brewing Company"
+},
+{
+"cat": "sports_viewing",
+"city": "tampa",
+"date": "2026-12-27",
+"link": "https://www.instagram.com/p/DgVataphDym/",
+"title": "NFL Sunday with Saucin Wings",
+"venue": "Wulfaven Brewing Company",
+"weekly": true
 },
 {
 "cat": "trivia_games",
@@ -12798,5 +12342,5 @@
 "venue": "Wulfaven Brewing Company"
 }
 ],
-"generated": "2026-12-13"
+"generated": "2026-12-14"
 }

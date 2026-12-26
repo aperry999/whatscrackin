@@ -3,108 +3,6 @@
 {
 "cat": "food_truck_food_special",
 "city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/Dgp3ariDr8o/",
-"time": "08:00",
-"title": "Weekend Breakfast",
-"venue": "Salud Cerveceria",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DeSPg9MCcMg/",
-"time": "17:00",
-"title": "University City Food Truck Friday",
-"venue": "Armored Cow Brewing Co.",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/De0A-DFjDpW/",
-"time": "19:00",
-"title": "World Tavern Poker Night",
-"venue": "Eleven Lakes Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DeaGtv9oGBm/",
-"title": "Friday Bowls & Salads Special",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/Dechyl3B88G/",
-"title": "$8 House Margs & $5 Fireball",
-"venue": "Heist Brewery and Barrel Arts",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/reel/DgiTlD-PIUT/",
-"title": "$8 Nachos",
-"venue": "Lenny Boy Brewing Co.",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgiEGN2FpUC/",
-"title": "Friday Pizza Night",
-"venue": "Off The Tracks Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/Dd37JIHDb6T/",
-"title": "$10 Flights",
-"venue": "Primal Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"title": "Friday Flight Day",
-"venue": "Primal Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"title": "Friday Flight Day",
-"venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DeRkR4snPlp/",
-"title": "$1 Off Flights",
-"venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
 "date": "2026-12-26",
 "link": "https://www.instagram.com/reel/DgdddjlOm3g/",
 "time": "10:00",
@@ -299,15 +197,6 @@
 "link": "https://www.instagram.com/reel/DgXwFappisj/",
 "title": "Game Day Specials",
 "venue": "Divine Barrel Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2026-12-27",
-"link": "https://www.instagram.com/p/DgLRoa5trLo/",
-"title": "Sunday NFL Viewing",
-"venue": "Edge City Brewery",
 "weekly": true
 },
 {
@@ -1406,15 +1295,6 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2026-12-30",
-"link": "https://www.instagram.com/p/DgLQGVRGqoA/",
-"title": "Black [Out] Wednesday Themed Drink Specials",
-"venue": "Replay Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-30",
 "link": "https://www.instagram.com/p/Dd18gjtD47A/",
 "title": "Hump Day Hops",
 "venue": "Resident Culture",
@@ -2203,15 +2083,6 @@
 "link": "https://www.instagram.com/reel/DgXwFappisj/",
 "title": "Game Day Specials",
 "venue": "Divine Barrel Brewing",
-"weekly": true
-},
-{
-"cat": "sports_viewing",
-"city": "charlotte",
-"date": "2027-01-03",
-"link": "https://www.instagram.com/p/DgLRoa5trLo/",
-"title": "Sunday NFL Viewing",
-"venue": "Edge City Brewery",
 "weekly": true
 },
 {
@@ -3231,15 +3102,6 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgLQGVRGqoA/",
-"title": "Black [Out] Wednesday Themed Drink Specials",
-"venue": "Replay Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2027-01-06",
 "link": "https://www.instagram.com/p/Dd18gjtD47A/",
 "title": "Hump Day Hops",
 "venue": "Resident Culture",
@@ -3679,6 +3541,108 @@
 "weekly": true
 },
 {
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/Dgp3ariDr8o/",
+"time": "08:00",
+"title": "Weekend Breakfast",
+"venue": "Salud Cerveceria",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeSPg9MCcMg/",
+"time": "17:00",
+"title": "University City Food Truck Friday",
+"venue": "Armored Cow Brewing Co.",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/De0A-DFjDpW/",
+"time": "19:00",
+"title": "World Tavern Poker Night",
+"venue": "Eleven Lakes Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeaGtv9oGBm/",
+"title": "Friday Bowls & Salads Special",
+"venue": "Club West Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/Dechyl3B88G/",
+"title": "$8 House Margs & $5 Fireball",
+"venue": "Heist Brewery and Barrel Arts",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/reel/DgiTlD-PIUT/",
+"title": "$8 Nachos",
+"venue": "Lenny Boy Brewing Co.",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgiEGN2FpUC/",
+"title": "Friday Pizza Night",
+"venue": "Off The Tracks Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/Dd37JIHDb6T/",
+"title": "$10 Flights",
+"venue": "Primal Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"title": "Friday Flight Day",
+"venue": "Primal Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"title": "Friday Flight Day",
+"venue": "Primal Brewery Belmont",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeRkR4snPlp/",
+"title": "$1 Off Flights",
+"venue": "Sweet Union Brewing",
+"weekly": true
+},
+{
 "cat": "fundraiser_community",
 "city": "charlotte",
 "date": "2027-01-11",
@@ -3705,114 +3669,6 @@
 "time": "14:00",
 "title": "Afterlight 2027: A Celebration of Dark Lagers",
 "venue": "Keepsake Brewery"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://ivanhoeparkbrewing.com/event/lenador-argentinian-grill-46/",
-"time": "12:00",
-"title": "Food truck: Lenador Argentinian Grill",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://ivanhoeparkbrewing.com/event/happy-hour-5-drafts-10/",
-"time": "14:00",
-"title": "Happy Hour $5 Drafts",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgPvT46JQY0/",
-"time": "15:00",
-"title": "Fish Fryday",
-"venue": "Redlight Redlight Brewpub",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-25",
-"featured": true,
-"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
-"time": "15:00",
-"title": "FriYay Happy Hour",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-25",
-"featured": true,
-"link": "https://www.instagram.com/p/DhIteB9MQTP/",
-"time": "15:00",
-"title": "Open Christmas: Free Meal from Red Panda Noodle",
-"venue": "À La Cart Downtown Orlando"
-},
-{
-"cat": "fundraiser_community",
-"city": "orlando",
-"date": "2026-12-25",
-"featured": true,
-"link": "https://www.instagram.com/reel/DhRMr2qhRuL/",
-"time": "15:00",
-"title": "Red Panda Noodle Complimentary Christmas Meal",
-"venue": "À La Cart Downtown Orlando"
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://ivanhoeparkbrewing.com/event/happier-hour-10/",
-"time": "16:00",
-"title": "Happier Hour",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://ivanhoeparkbrewing.com/event/happy-hour-6-drafts-28/",
-"time": "16:00",
-"title": "Happy Hour $6 Drafts",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DhQuhiupQXk/",
-"time": "17:00",
-"title": "Christmas Night Special Menu",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DhWXrbqJZmS/",
-"time": "17:00",
-"title": "Open Christmas Nite",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-25",
-"link": "https://ivanhoeparkbrewing.com/event/one-done-weekend-party-starter-10/",
-"title": "One & Done Weekend Party Starter",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
 },
 {
 "cat": "fitness_run_club",
@@ -3962,6 +3818,14 @@
 "link": "https://www.instagram.com/reel/DhWMmruRfI1/",
 "title": "Wear UCF = $5 BREW-CF",
 "venue": "Brewlando Brewing"
+},
+{
+"cat": "festival_party",
+"city": "orlando",
+"date": "2026-12-26",
+"link": "https://www.instagram.com/p/DhZfbI0R4tg/",
+"title": "Day After Christmas Party with Throwback Champ",
+"venue": "The Commission Beer Chamber"
 },
 {
 "cat": "food_truck_food_special",
@@ -4433,7 +4297,7 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2026-12-29",
-"link": "https://www.instagram.com/p/DhG_aIPPbe5/",
+"link": "https://www.instagram.com/p/DhZA_uDQ1NR/",
 "time": "19:00",
 "title": "Beer Bingo w/ The Brothers",
 "venue": "Dees Brothers Brewery",
@@ -4965,6 +4829,14 @@
 "title": "Tribe Called Thursdays",
 "venue": "The Commission Beer Chamber",
 "weekly": true
+},
+{
+"cat": "festival_party",
+"city": "orlando",
+"date": "2026-12-31",
+"link": "https://www.instagram.com/p/DhZfbI0R4tg/",
+"title": "Very Bori New Year's Eve with Throwback Champ",
+"venue": "The Commission Beer Chamber"
 },
 {
 "cat": "trivia_games",
@@ -5873,6 +5745,26 @@
 "weekly": true
 },
 {
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgPvT46JQY0/",
+"time": "15:00",
+"title": "Fish Fryday",
+"venue": "Redlight Redlight Brewpub",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
+"time": "15:00",
+"title": "FriYay Happy Hour",
+"venue": "Toll Road Brewing Company",
+"weekly": true
+},
+{
 "cat": "drink_special",
 "city": "orlando",
 "date": "2027-01-08",
@@ -6186,72 +6078,22 @@
 "weekly": true
 },
 {
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DghxWzHkSgi/",
-"time": "11:00",
-"title": "Flatbread Friday",
-"venue": "Dented Keg Ale Works",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgiLYp2Je_d/",
-"time": "12:00",
-"title": "Friday Lunch Special",
-"venue": "Common Dialect Beerworks",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "17:00",
-"title": "Tower 10 Burgers Food Truck",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
-"cat": "beer_release_tap_takeover",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/Dg2zyrYRLpP/",
-"time": "18:00",
-"title": "Beermas Christmas Night Leftovers Tapping",
-"venue": "Leaven Brewing"
-},
-{
-"cat": "other",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgiTWkmmF-l/",
-"time": "18:30",
-"title": "Magic Night",
-"venue": "Wulfaven Brewing Company",
-"weekly": true
-},
-{
-"cat": "comedy_open_mic",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgfiqsHRAIe/",
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-18",
+"link": "https://ivanhoeparkbrewing.com/event/texas-hold-em-mondays-13/",
 "time": "19:00",
-"title": "First Friday Karaoke",
-"venue": "Wild Rover Brewing Company",
+"title": "Texas Hold ‘Em Mondays",
+"venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
 {
-"cat": "comedy_open_mic",
-"city": "tampa",
-"date": "2026-12-25",
-"link": "https://www.instagram.com/p/DgpiVGLjug6/",
-"time": "20:00",
-"title": "Karaoke",
-"venue": "Dented Keg Ale Works",
+"cat": "drink_special",
+"city": "orlando",
+"date": "2027-01-18",
+"link": "https://ivanhoeparkbrewing.com/event/case-of-the-mondays-case-special-13/",
+"title": "Case of the Mondays Case Special",
+"venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
 {
@@ -6726,7 +6568,67 @@
 "title": "Bingo Thursday",
 "venue": "Dented Keg Ale Works",
 "weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DghxWzHkSgi/",
+"time": "11:00",
+"title": "Flatbread Friday",
+"venue": "Dented Keg Ale Works",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgiLYp2Je_d/",
+"time": "12:00",
+"title": "Friday Lunch Special",
+"venue": "Common Dialect Beerworks",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgairGzITs8/",
+"time": "17:00",
+"title": "Tower 10 Burgers Food Truck",
+"venue": "Crooked Thumb Brewery",
+"weekly": true
+},
+{
+"cat": "other",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgiTWkmmF-l/",
+"time": "18:30",
+"title": "Magic Night",
+"venue": "Wulfaven Brewing Company",
+"weekly": true
+},
+{
+"cat": "comedy_open_mic",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgfiqsHRAIe/",
+"time": "19:00",
+"title": "First Friday Karaoke",
+"venue": "Wild Rover Brewing Company",
+"weekly": true
+},
+{
+"cat": "comedy_open_mic",
+"city": "tampa",
+"date": "2027-01-08",
+"link": "https://www.instagram.com/p/DgpiVGLjug6/",
+"time": "20:00",
+"title": "Karaoke",
+"venue": "Dented Keg Ale Works",
+"weekly": true
 }
 ],
-"generated": "2026-12-25"
+"generated": "2026-12-26"
 }

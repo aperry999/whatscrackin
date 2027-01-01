@@ -1,506 +1,6 @@
 {
 "events": [
 {
-"cat": "market_vendor",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dg5NKgbCGhQ/",
-"time": "12:00",
-"title": "Moontime Market Widespread Panic NYE Pre-Party",
-"venue": "Triple C Brewing Company"
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgSeAUxmwhi/",
-"time": "12:00",
-"title": "Widespread Panic New Year's Eve Pre Party with Strictly Liquid",
-"venue": "Triple C Brewing Company"
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgc8f-mFc1A/",
-"time": "13:00",
-"title": "Widespread Panic Pre-Party: Crystal Fountains",
-"venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DePpH0kjeXX/",
-"time": "14:00",
-"title": "Thirsty Thursday $2 Off Pitchers",
-"venue": "Americana Beer Company",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgc8f-mFc1A/",
-"time": "15:00",
-"title": "Widespread Panic Pre-Party: Josh Daniels",
-"venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/Dgx-o37hlJS/",
-"time": "17:00",
-"title": "Ghost Mode Arcade Happy Hour",
-"venue": "Ghostface Brewing",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dg6DhUWvCro/",
-"time": "17:00",
-"title": "Old Armor New Year's Eve 2027",
-"venue": "Old Armor Beer Company"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgc8f-mFc1A/",
-"time": "17:00",
-"title": "Food Truck: Taco Green-go",
-"venue": "Vaulted Oak Brewing"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/De9-AauNL5a/",
-"time": "17:30",
-"title": "Cards & Contraband Game Night",
-"venue": "Heist Brewery",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DfiIZgJIE1O/",
-"time": "18:00",
-"title": "Live Music",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "comedy_open_mic",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHaEj9EYZc/",
-"time": "18:30",
-"title": "Open Mic Night",
-"venue": "Amor Artis Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeIfXnnAC7B/",
-"time": "18:30",
-"title": "Birdsong Run Club",
-"venue": "Birdsong Brewing Co.",
-"weekly": true
-},
-{
-"cat": "comedy_open_mic",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgtWUWVggFa/",
-"time": "18:30",
-"title": "Open Mic Night",
-"venue": "Lake Norman Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DfP_vXvG3HD/",
-"time": "18:30",
-"title": "World Tavern Poker",
-"venue": "Lake Norman Brewery",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "charlotte",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
-"time": "18:30",
-"title": "Book Club",
-"venue": "Neoteric Brewing",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DfqURI0BiA-/",
-"time": "18:30",
-"title": "Line Dancing with Lucky Line Dancing",
-"venue": "Old Armor Beer Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeKz_u7li46/",
-"time": "18:30",
-"title": "Music Bingo",
-"venue": "Percent Tap House",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"time": "18:30",
-"title": "Beer & Boardgames",
-"venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dd9EvozxBd1/",
-"time": "18:30",
-"title": "Putting League",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeP6jJuCDHz/",
-"time": "18:30",
-"title": "Triple C Beer Runners",
-"venue": "Triple C Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DehjL1QDJPr/",
-"time": "19:00",
-"title": "Music Trivia with Big Pop",
-"venue": "Americana Beer Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeP_EH8hQBd/",
-"time": "19:00",
-"title": "Music Bingo",
-"venue": "Ghostface Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DgdddjlOm3g/",
-"time": "19:00",
-"title": "Drink & Think Trivia",
-"venue": "Gilde Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeFYp-_vR_n/",
-"time": "19:00",
-"title": "Music Bingo",
-"venue": "Heist Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHaunPlSCo/",
-"time": "19:00",
-"title": "Music Bingo",
-"venue": "Hoptown Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgd7Qwcjxvj/",
-"time": "19:00",
-"title": "NYE Music Bingo",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgtYr6Pk5fR/",
-"time": "19:00",
-"title": "New Year's Eve Music Bingo",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "class_workshop",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"time": "19:00",
-"title": "Paint & Brew",
-"venue": "Primal Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"time": "19:00",
-"title": "Trivia Night",
-"venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dd9QUI5kTvs/",
-"time": "19:00",
-"title": "Trivia Night",
-"venue": "Royal Bliss Brewing Co.",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgbVVozxIFN/",
-"time": "19:00",
-"title": "Live Band Karaoke NYE Party",
-"venue": "Slow Play Brewing"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgxcIGrRmNh/",
-"time": "19:00",
-"title": "Trivia Night",
-"venue": "Sugar Creek Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeKTcLrka9V/",
-"time": "19:00",
-"title": "Trivia",
-"venue": "The Chamber by Wooden Robot",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgbHIR4ES1w/",
-"time": "19:00",
-"title": "Trivia Thursdays (NoDa)",
-"venue": "Wooden Robot Brewery",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgkzthzpdve/",
-"time": "20:00",
-"title": "New Year's Eve Celebration",
-"venue": "Club West Brewing"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dg6DhUWvCro/",
-"time": "20:00",
-"title": "BACARDÍ & GREY GOOSE Cocktail Sampling",
-"venue": "Old Armor Beer Company"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeO_bz5jnwq/",
-"time": "20:00",
-"title": "Trivia Thursday",
-"venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DgvYxSIShqU/",
-"time": "20:30",
-"title": "New Year's Eve Drag & DJ Dance Party",
-"venue": "Burial Beer Co. Charlotte Taproom"
-},
-{
-"cat": "beer_release_tap_takeover",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgjBzvciN1h/",
-"title": "The Seeker IPA Release",
-"venue": "Birdsong Brewing Co."
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DgbApe-xgYv/",
-"title": "Rotating Smash Burger",
-"venue": "Cabarrus Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DehZUhGjkBY/",
-"title": "Thursday Food & Drink Specials",
-"venue": "Club West Brewing",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DffTiGflEpB/",
-"title": "New Year's Eve Party",
-"venue": "Durty Bull Brewing Company"
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgdQrlZNsO0/",
-"title": "New Year's Eve & Last Trivia of the Year",
-"venue": "Edge City Brewery"
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgyDnebEbi3/",
-"title": "Thursday Pizza BOGO",
-"venue": "Fonta Flora Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/Dgx-o37hlJS/",
-"title": "$6 Mules",
-"venue": "Ghostface Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dechyl3B88G/",
-"title": "$5 Thursdays",
-"venue": "Heist Brewery and Barrel Arts",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgd7Qwcjxvj/",
-"title": "Five Little Birds",
-"venue": "King Canary Brewing"
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHTXIAAEjw/",
-"title": "Thirsty Thursday",
-"venue": "Lost Worlds Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Music Bingo",
-"venue": "Middle James Brewing Company",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"title": "Throwback Thursday",
-"venue": "Primal Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DeHX8FADY_B/",
-"title": "Throwback Thursday",
-"venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgp3ariDr8o/",
-"title": "$9 Wings & Tavern Pizzas",
-"venue": "Salud Cerveceria",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgf9vwnJTiH/",
-"title": "$5 Perfectenschlager",
-"venue": "The Chamber by Wooden Robot",
-"weekly": true
-},
-{
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2027-01-01",
@@ -689,16 +189,6 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2027-01-03",
-"link": "https://www.instagram.com/p/DfVZm3FNYCP/",
-"time": "12:00",
-"title": "Gameday Pitchers & Mimosas",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2027-01-03",
 "link": "https://www.instagram.com/p/DeW4S6bCIH-/",
 "title": "Sunday Funday Specials",
 "venue": "Club West Brewing",
@@ -795,11 +285,11 @@
 "weekly": true
 },
 {
-"cat": "food_truck_food_special",
+"cat": "sports_viewing",
 "city": "charlotte",
 "date": "2027-01-03",
-"link": "https://www.instagram.com/p/DeHVI-wEXba/",
-"title": "Football Sundays",
+"link": "https://www.instagram.com/p/Dg5bwiIBAmx/",
+"title": "Football Sunday",
 "venue": "Wooden Robot Brewery",
 "weekly": true
 },
@@ -915,15 +405,6 @@
 "link": "https://www.instagram.com/p/DgprsoQEdbG/",
 "title": "Mug Club Mondays",
 "venue": "Lore Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2027-01-04",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Wings Night",
-"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -1097,30 +578,10 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-05",
-"link": "https://www.instagram.com/p/Dd9EvozxBd1/",
-"time": "19:00",
-"title": "Trivia",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-05",
 "link": "https://www.instagram.com/p/DfUz8dllfAY/",
 "time": "19:00",
 "title": "Trivia with Deejai Thai",
 "venue": "Vaulted Oak Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-05",
-"link": "https://www.instagram.com/p/DeHVI-wEXba/",
-"time": "19:00",
-"title": "Trivia Tuesdays",
-"venue": "Wooden Robot Brewery",
 "weekly": true
 },
 {
@@ -1131,15 +592,6 @@
 "time": "19:30",
 "title": "Open Mic with Jared Evans",
 "venue": "Heist Brewery",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2027-01-05",
-"link": "https://www.instagram.com/p/DfKjZ4ERJJb/",
-"title": "Kids Eat Free",
-"venue": "Cabarrus Brewing Company",
 "weekly": true
 },
 {
@@ -1200,15 +652,6 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-05",
-"link": "https://www.instagram.com/p/DgaLPWDkSIB/",
-"title": "Trivia & Taco Tuesday",
-"venue": "Middle James Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-05",
 "link": "https://www.instagram.com/p/DebprQ6IK05/",
 "title": "Mindless Minutia Trivia",
 "venue": "Petty Thieves Brewing Co",
@@ -1250,16 +693,6 @@
 "time": "15:00",
 "title": "Wine Night",
 "venue": "Lake Norman Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgazCC7pUpP/",
-"time": "15:00",
-"title": "$5 Pints All Day",
-"venue": "The Print Shop",
 "weekly": true
 },
 {
@@ -1320,16 +753,6 @@
 "time": "18:00",
 "title": "Fun Time Bingo Hour",
 "venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgaaYvon8PL/",
-"time": "18:15",
-"title": "Run Club x Latinos Run Charlotte",
-"venue": "NoDa Brewing Company",
 "weekly": true
 },
 {
@@ -1423,16 +846,6 @@
 "weekly": true
 },
 {
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgbHIR4ES1w/",
-"time": "18:30",
-"title": "Run Club (South End)",
-"venue": "Wooden Robot Brewery",
-"weekly": true
-},
-{
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-06",
@@ -1480,6 +893,16 @@
 "time": "19:00",
 "title": "Trivia",
 "venue": "Hoptown Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-06",
+"link": "https://www.instagram.com/p/DgsM9-zhNFr/",
+"time": "19:00",
+"title": "Weekly Puzzle Race",
+"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -1598,30 +1021,12 @@
 "weekly": true
 },
 {
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/Dgabpw3iRKm/",
-"title": "General Trivia with Joe",
-"venue": "Lore Brewing Company",
-"weekly": true
-},
-{
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2027-01-06",
 "link": "https://www.instagram.com/p/DeZUiDak7tr/",
 "title": "Half Off Wine Bottles",
 "venue": "Lost Worlds Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Puzzle Tournament Qualifiers",
-"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -1719,16 +1124,6 @@
 "weekly": true
 },
 {
-"cat": "comedy_open_mic",
-"city": "charlotte",
-"date": "2027-01-07",
-"link": "https://www.instagram.com/p/DeHaEj9EYZc/",
-"time": "18:30",
-"title": "Open Mic Night",
-"venue": "Amor Artis Brewing",
-"weekly": true
-},
-{
 "cat": "fitness_run_club",
 "city": "charlotte",
 "date": "2027-01-07",
@@ -1796,16 +1191,6 @@
 "time": "18:30",
 "title": "Beer & Boardgames",
 "venue": "Primal Brewery Belmont",
-"weekly": true
-},
-{
-"cat": "other",
-"city": "charlotte",
-"date": "2027-01-07",
-"link": "https://www.instagram.com/p/Dd9EvozxBd1/",
-"time": "18:30",
-"title": "Putting League",
-"venue": "Slow Play Brewing",
 "weekly": true
 },
 {
@@ -1942,16 +1327,6 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-07",
-"link": "https://www.instagram.com/p/DgbHIR4ES1w/",
-"time": "19:00",
-"title": "Trivia Thursdays (NoDa)",
-"venue": "Wooden Robot Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-07",
 "link": "https://www.instagram.com/p/DeO_bz5jnwq/",
 "time": "20:00",
 "title": "Trivia Thursday",
@@ -1962,8 +1337,8 @@
 "cat": "food_truck_food_special",
 "city": "charlotte",
 "date": "2027-01-07",
-"link": "https://www.instagram.com/reel/DgbApe-xgYv/",
-"title": "Rotating Smash Burger",
+"link": "https://www.instagram.com/p/Dgdgf5DkXtQ/",
+"title": "Southern Smash Thursday Smashburger",
 "venue": "Cabarrus Brewing Company",
 "weekly": true
 },
@@ -2019,15 +1394,6 @@
 "link": "https://www.instagram.com/p/DeHTXIAAEjw/",
 "title": "Thirsty Thursday",
 "venue": "Lost Worlds Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-07",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Music Bingo",
-"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -2229,16 +1595,6 @@
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2027-01-10",
-"link": "https://www.instagram.com/p/DfVZm3FNYCP/",
-"time": "12:00",
-"title": "Gameday Pitchers & Mimosas",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2027-01-10",
 "link": "https://www.instagram.com/p/DeW4S6bCIH-/",
 "title": "Sunday Funday Specials",
 "venue": "Club West Brewing",
@@ -2335,11 +1691,11 @@
 "weekly": true
 },
 {
-"cat": "food_truck_food_special",
+"cat": "sports_viewing",
 "city": "charlotte",
 "date": "2027-01-10",
-"link": "https://www.instagram.com/p/DeHVI-wEXba/",
-"title": "Football Sundays",
+"link": "https://www.instagram.com/p/Dg5bwiIBAmx/",
+"title": "Football Sunday",
 "venue": "Wooden Robot Brewery",
 "weekly": true
 },
@@ -2454,15 +1810,6 @@
 "link": "https://www.instagram.com/p/DgprsoQEdbG/",
 "title": "Mug Club Mondays",
 "venue": "Lore Brewing Company",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2027-01-11",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Wings Night",
-"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -2636,30 +1983,10 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-12",
-"link": "https://www.instagram.com/p/Dd9EvozxBd1/",
-"time": "19:00",
-"title": "Trivia",
-"venue": "Slow Play Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-12",
 "link": "https://www.instagram.com/p/DfUz8dllfAY/",
 "time": "19:00",
 "title": "Trivia with Deejai Thai",
 "venue": "Vaulted Oak Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-12",
-"link": "https://www.instagram.com/p/DeHVI-wEXba/",
-"time": "19:00",
-"title": "Trivia Tuesdays",
-"venue": "Wooden Robot Brewery",
 "weekly": true
 },
 {
@@ -2670,15 +1997,6 @@
 "time": "19:30",
 "title": "Open Mic with Jared Evans",
 "venue": "Heist Brewery",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "charlotte",
-"date": "2027-01-12",
-"link": "https://www.instagram.com/p/DfKjZ4ERJJb/",
-"title": "Kids Eat Free",
-"venue": "Cabarrus Brewing Company",
 "weekly": true
 },
 {
@@ -2739,15 +2057,6 @@
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-12",
-"link": "https://www.instagram.com/p/DgaLPWDkSIB/",
-"title": "Trivia & Taco Tuesday",
-"venue": "Middle James Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-12",
 "link": "https://www.instagram.com/p/DebprQ6IK05/",
 "title": "Mindless Minutia Trivia",
 "venue": "Petty Thieves Brewing Co",
@@ -2789,16 +2098,6 @@
 "time": "15:00",
 "title": "Wine Night",
 "venue": "Lake Norman Brewery",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "charlotte",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgazCC7pUpP/",
-"time": "15:00",
-"title": "$5 Pints All Day",
-"venue": "The Print Shop",
 "weekly": true
 },
 {
@@ -2859,16 +2158,6 @@
 "time": "18:00",
 "title": "Fun Time Bingo Hour",
 "venue": "Sweet Union Brewing",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgaaYvon8PL/",
-"time": "18:15",
-"title": "Run Club x Latinos Run Charlotte",
-"venue": "NoDa Brewing Company",
 "weekly": true
 },
 {
@@ -2962,16 +2251,6 @@
 "weekly": true
 },
 {
-"cat": "fitness_run_club",
-"city": "charlotte",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgbHIR4ES1w/",
-"time": "18:30",
-"title": "Run Club (South End)",
-"venue": "Wooden Robot Brewery",
-"weekly": true
-},
-{
 "cat": "trivia_games",
 "city": "charlotte",
 "date": "2027-01-13",
@@ -3019,6 +2298,16 @@
 "time": "19:00",
 "title": "Trivia",
 "venue": "Hoptown Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-13",
+"link": "https://www.instagram.com/p/DgsM9-zhNFr/",
+"time": "19:00",
+"title": "Weekly Puzzle Race",
+"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -3137,30 +2426,12 @@
 "weekly": true
 },
 {
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/Dgabpw3iRKm/",
-"title": "General Trivia with Joe",
-"venue": "Lore Brewing Company",
-"weekly": true
-},
-{
 "cat": "drink_special",
 "city": "charlotte",
 "date": "2027-01-13",
 "link": "https://www.instagram.com/p/DeZUiDak7tr/",
 "title": "Half Off Wine Bottles",
 "venue": "Lost Worlds Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "charlotte",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/Dd9kHFcNNJ8/",
-"title": "Puzzle Tournament Qualifiers",
-"venue": "Middle James Brewing Company",
 "weekly": true
 },
 {
@@ -3218,6 +2489,355 @@
 "weekly": true
 },
 {
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DePpH0kjeXX/",
+"time": "14:00",
+"title": "Thirsty Thursday $2 Off Pitchers",
+"venue": "Americana Beer Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/Dgx-o37hlJS/",
+"time": "17:00",
+"title": "Ghost Mode Arcade Happy Hour",
+"venue": "Ghostface Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/De9-AauNL5a/",
+"time": "17:30",
+"title": "Cards & Contraband Game Night",
+"venue": "Heist Brewery",
+"weekly": true
+},
+{
+"cat": "live_music",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DfiIZgJIE1O/",
+"time": "18:00",
+"title": "Live Music",
+"venue": "Club West Brewing",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeIfXnnAC7B/",
+"time": "18:30",
+"title": "Birdsong Run Club",
+"venue": "Birdsong Brewing Co.",
+"weekly": true
+},
+{
+"cat": "comedy_open_mic",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgtWUWVggFa/",
+"time": "18:30",
+"title": "Open Mic Night",
+"venue": "Lake Norman Brewery",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DfP_vXvG3HD/",
+"time": "18:30",
+"title": "World Tavern Poker",
+"venue": "Lake Norman Brewery",
+"weekly": true
+},
+{
+"cat": "other",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dg6b2bfIZAj/",
+"time": "18:30",
+"title": "Book Club",
+"venue": "Neoteric Brewing",
+"weekly": true
+},
+{
+"cat": "festival_party",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/DfqURI0BiA-/",
+"time": "18:30",
+"title": "Line Dancing with Lucky Line Dancing",
+"venue": "Old Armor Beer Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeKz_u7li46/",
+"time": "18:30",
+"title": "Music Bingo",
+"venue": "Percent Tap House",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"time": "18:30",
+"title": "Beer & Boardgames",
+"venue": "Primal Brewery Belmont",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeP6jJuCDHz/",
+"time": "18:30",
+"title": "Triple C Beer Runners",
+"venue": "Triple C Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DehjL1QDJPr/",
+"time": "19:00",
+"title": "Music Trivia with Big Pop",
+"venue": "Americana Beer Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/De98tbQtDu7/",
+"time": "19:00",
+"title": "Trivia",
+"venue": "Edge City Brewery",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeP_EH8hQBd/",
+"time": "19:00",
+"title": "Music Bingo",
+"venue": "Ghostface Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/DgdddjlOm3g/",
+"time": "19:00",
+"title": "Drink & Think Trivia",
+"venue": "Gilde Brewery",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeFYp-_vR_n/",
+"time": "19:00",
+"title": "Music Bingo",
+"venue": "Heist Brewery",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHaunPlSCo/",
+"time": "19:00",
+"title": "Music Bingo",
+"venue": "Hoptown Brewing Company",
+"weekly": true
+},
+{
+"cat": "class_workshop",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"time": "19:00",
+"title": "Paint & Brew",
+"venue": "Primal Brewery",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"time": "19:00",
+"title": "Trivia Night",
+"venue": "Primal Brewery Belmont",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dd9QUI5kTvs/",
+"time": "19:00",
+"title": "Trivia Night",
+"venue": "Royal Bliss Brewing Co.",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgxcIGrRmNh/",
+"time": "19:00",
+"title": "Trivia Night",
+"venue": "Sugar Creek Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeKTcLrka9V/",
+"time": "19:00",
+"title": "Trivia",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dgc8f-mFc1A/",
+"time": "19:00",
+"title": "Music Bingo with Taco Green-Go",
+"venue": "Vaulted Oak Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeO_bz5jnwq/",
+"time": "20:00",
+"title": "Trivia Thursday",
+"venue": "Sweet Union Brewing",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dgdgf5DkXtQ/",
+"title": "Southern Smash Thursday Smashburger",
+"venue": "Cabarrus Brewing Company",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/DehZUhGjkBY/",
+"title": "Thursday Food & Drink Specials",
+"venue": "Club West Brewing",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgyDnebEbi3/",
+"title": "Thursday Pizza BOGO",
+"venue": "Fonta Flora Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/Dgx-o37hlJS/",
+"title": "$6 Mules",
+"venue": "Ghostface Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dechyl3B88G/",
+"title": "$5 Thursdays",
+"venue": "Heist Brewery and Barrel Arts",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DfiUlCQn5Kq/",
+"title": "Music Bingo",
+"venue": "King Canary Brewing",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHTXIAAEjw/",
+"title": "Thirsty Thursday",
+"venue": "Lost Worlds Brewing Company",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"title": "Throwback Thursday",
+"venue": "Primal Brewery",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeHX8FADY_B/",
+"title": "Throwback Thursday",
+"venue": "Primal Brewery Belmont",
+"weekly": true
+},
+{
+"cat": "food_truck_food_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dgp3ariDr8o/",
+"title": "$9 Wings & Tavern Pizzas",
+"venue": "Salud Cerveceria",
+"weekly": true
+},
+{
+"cat": "drink_special",
+"city": "charlotte",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dgf9vwnJTiH/",
+"title": "$5 Perfectenschlager",
+"venue": "The Chamber by Wooden Robot",
+"weekly": true
+},
+{
 "cat": "beer_release_tap_takeover",
 "city": "charlotte",
 "date": "2027-01-16",
@@ -3237,434 +2857,13 @@
 "weekly": true
 },
 {
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhisnloAWzl/",
-"time": "11:30",
-"title": "New Year's Eve",
-"venue": "Half Barrel Beer Project"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DheDwX3vaqg/",
-"time": "12:00",
-"title": "New Year's Eve: Last Pints of 2026",
-"venue": "Dees Brothers Brewery"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhlCBZsiTiC/",
-"time": "12:00",
-"title": "Noon Year's Eve Party",
-"venue": "Deviant Wolfe Brewing"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Df-GMuzT1Hu/",
-"time": "12:00",
-"title": "Ball Drop Soirée: German Midnight Countdown",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://ivanhoeparkbrewing.com/event/lenador-argentinian-grill-50/",
-"time": "12:00",
-"title": "Food truck: Lenador Argentinian Grill",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhiWk6AlmRm/",
-"time": "13:00",
-"title": "Live Music w/ Rick Krasowski",
-"venue": "Crooked Can Winter Garden"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhbWXPJDtno/",
-"time": "14:00",
-"title": "New Year's Eve",
-"venue": "Ironhead Brewing"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DhiWBuvDFV7/",
-"time": "15:00",
-"title": "New Year's Eve Special Taproom Hours",
-"venue": "Windermere Brewing Company"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhG5cS3JUoK/",
-"time": "16:00",
-"title": "New Year's Eve",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://ivanhoeparkbrewing.com/event/happy-hour-6-drafts-30/",
-"time": "16:00",
-"title": "Happy Hour $6 Drafts",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhiWk6AlmRm/",
-"time": "17:00",
-"title": "Live Music w/ Nicole Equerme",
-"venue": "Crooked Can Winter Garden"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DfpySzNvIRf/",
-"time": "17:00",
-"title": "Game Night",
-"venue": "Ironhead Brewing",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhgcvdJqWtU/",
-"time": "17:00",
-"title": "Dinner by The Pass Kitchen",
-"venue": "Tactical Brewing Co."
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhiWk6AlmRm/",
-"time": "18:00",
-"title": "Live Music w/ Scott Baker",
-"venue": "Crooked Can Minneola"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dd1iFNjEQWv/",
-"time": "18:00",
-"title": "Trivia hosted by Puzzles Entertainment",
-"venue": "Crooked Can Minneola",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Df-GMuzT1Hu/",
-"time": "18:00",
-"title": "Ball Drop Soirée: Midnight Countdown",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhdfdZ1TXcN/",
-"time": "18:00",
-"title": "Ball Drop Soirée: Midnight Keg Drop",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhlcuSORAjP/",
-"time": "18:00",
-"title": "NYE Enchantment Under the Sea Dance",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhmVp7yJKBm/",
-"time": "18:00",
-"title": "NYE Party",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhgmolKxePC/",
-"time": "18:00",
-"title": "New Year's Eve Dance: Enchantment Under the Sea",
-"venue": "Redlight Redlight Brewpub"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/reel/Dhf_2ZpT-b3/",
-"time": "18:00",
-"title": "New Year's Eve Party",
-"venue": "RockPit Brewing & Distilling"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/p/DgiHvWiB-rc/",
-"time": "18:00",
-"title": "Ring in the New Year",
-"venue": "RockPit Brewing & Distilling"
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DeZuJU2Kc6N/",
-"time": "18:15",
-"title": "Run Club",
-"venue": "Windermere Brewing Company",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhgcvdJqWtU/",
-"time": "18:30",
-"title": "NYE Run Club",
-"venue": "Tactical Brewing Co."
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/p/DhePwYUmGjv/",
-"time": "18:30",
-"title": "New Year's Eve Trivia with Mike G",
-"venue": "À La Cart SoDo District"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhlFb3FmcJ1/",
-"time": "19:00",
-"title": "Music Bingo: Heavy Metal Hits & Crowd Vote",
-"venue": "Gravity Taproom"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DheAP5WCCFt/",
-"time": "19:00",
-"title": "New Year's Eve Music Bingo",
-"venue": "Gravity Taproom"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dg7tYDuRh_M/",
-"time": "19:00",
-"title": "Jukebox Bingo",
-"venue": "Home State Brewing Co.",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/p/DeGSStLtiZd/",
-"time": "19:00",
-"title": "Feisty Trivia",
-"venue": "RockPit Brewing & Distilling",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"featured": true,
-"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
-"time": "19:00",
-"title": "Singo Music Bingo",
-"venue": "Toll Road Brewing Company",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgtE2oEJchk/",
-"time": "20:00",
-"title": "New Year's Eve Masquerade Party",
-"venue": "Celebration Brewing"
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DhlJ_wSRE59/",
-"time": "20:00",
-"title": "Soul Dobo Puerto Rican Soul Food",
-"venue": "The Commission Beer Chamber"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhggyHWiEVq/",
-"time": "21:00",
-"title": "A Very Bori NYE",
-"venue": "The Commission Beer Chamber"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/Dhigk0viZV5/",
-"time": "21:00",
-"title": "A Very Bori New Year's Eve",
-"venue": "The Commission Beer Chamber"
-},
-{
-"cat": "live_music",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhiWk6AlmRm/",
-"time": "21:30",
-"title": "Live Music w/ Joey Rodriguez",
-"venue": "Crooked Can Minneola"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgvFRDHEQVa/",
-"title": "Trivia Thursdays",
-"venue": "Brewlando Maitland",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgvFRDHEQVa/",
-"title": "Trivia Thursdays",
-"venue": "Brewlando Sanford",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhidNqxieC0/",
-"title": "Tabletop Thursday",
-"venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhlFb3FmcJ1/",
-"title": "$5 Featured Lager Pints",
-"venue": "Gravity Taproom"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhlFb3FmcJ1/",
-"title": "New Year's Eve Celebration",
-"venue": "Gravity Taproom"
-},
-{
 "cat": "beer_release_tap_takeover",
 "city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhierjAzoj8/",
-"title": "Ball Drop Brut IPA Release",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Empire Trivia",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "drink_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Df-GMuzT1Hu/",
-"title": "Two Midnights Passport",
-"venue": "Ivanhoe Park Brewing Co"
-},
-{
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://ivanhoeparkbrewing.com/event/tasty-thursdays-10/",
-"title": "Tasty Thursdays",
-"venue": "Ivanhoe Park Lager House",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dhlq6okqM5L/",
-"title": "New Year's Eve Dinner Special: Sautéed Grouper",
-"venue": "Runabout Brewing"
-},
-{
-"cat": "festival_party",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DhgcvdJqWtU/",
-"title": "New Year's Eve Party",
-"venue": "Tactical Brewing Co."
-},
-{
-"cat": "other",
-"city": "orlando",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/reel/DggLsARxRCE/",
-"title": "Tribe Called Thursdays",
-"venue": "The Commission Beer Chamber",
-"weekly": true
+"date": "2027-01-01",
+"link": "https://www.instagram.com/p/Dhny9xhG_hl/",
+"time": "12:00",
+"title": "New Year's Day Pizza Party + Dark Lord XXX Tapping",
+"venue": "GB's Bottle Shop"
 },
 {
 "cat": "food_truck_food_special",
@@ -3806,6 +3005,38 @@
 "venue": "Deviant Wolfe Brewing"
 },
 {
+"cat": "other",
+"city": "orlando",
+"date": "2027-01-01",
+"link": "https://www.instagram.com/p/DhnmwEBGWty/",
+"title": "2027 Bingo Goal Cards Giveaway",
+"venue": "Home State Brewing Co."
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2027-01-01",
+"link": "https://www.instagram.com/p/DhnmwEBGWty/",
+"title": "Hot Dog of the Month: Chili Cheese Dog",
+"venue": "Home State Brewing Co."
+},
+{
+"cat": "beer_release_tap_takeover",
+"city": "orlando",
+"date": "2027-01-01",
+"link": "https://www.instagram.com/p/DhnmwEBGWty/",
+"title": "New Beers: Sandhill Sabotage & Hamlin Helles",
+"venue": "Home State Brewing Co."
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2027-01-01",
+"link": "https://www.instagram.com/p/DhnmwEBGWty/",
+"title": "New Year's Day Lunch Special",
+"venue": "Home State Brewing Co."
+},
+{
 "cat": "food_truck_food_special",
 "city": "orlando",
 "date": "2027-01-01",
@@ -3869,6 +3100,15 @@
 "link": "https://www.instagram.com/reel/Dhgor7JyR1Z/",
 "title": "Stout Party",
 "venue": "À La Cart Milk District"
+},
+{
+"cat": "sports_viewing",
+"city": "orlando",
+"date": "2027-01-02",
+"link": "https://www.instagram.com/p/Dhnn1DuPYyP/",
+"time": "09:30",
+"title": "Citrus Bowl Watch Party & Brunch",
+"venue": "Ivanhoe Park Lager House"
 },
 {
 "cat": "fitness_run_club",
@@ -4128,6 +3368,16 @@
 "venue": "Toll Road Brewing Company"
 },
 {
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2027-01-03",
+"link": "https://ivanhoeparkbrewing.com/event/ivanhoe-village-farmers-market-11/",
+"time": "13:00",
+"title": "Ivanhoe Village Farmers Market",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
 "cat": "drink_special",
 "city": "orlando",
 "date": "2027-01-03",
@@ -4196,15 +3446,6 @@
 "date": "2027-01-03",
 "link": "https://ivanhoeparkbrewing.com/event/swededish-8/",
 "title": "Food truck: Swededish",
-"venue": "Ivanhoe Park Brewing Co",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2027-01-03",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Ivanhoe Village Farmers Market",
 "venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
@@ -4395,15 +3636,6 @@
 "weekly": true
 },
 {
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2027-01-04",
-"link": "https://www.instagram.com/p/Dd9_d-2STAI/",
-"title": "Mahjong Mondays",
-"venue": "À La Cart Milk District",
-"weekly": true
-},
-{
 "cat": "beer_release_tap_takeover",
 "city": "orlando",
 "date": "2027-01-05",
@@ -4470,16 +3702,6 @@
 "time": "19:00",
 "title": "Poker League",
 "venue": "Home State Brewing Co.",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2027-01-05",
-"link": "https://www.instagram.com/p/DeuA-EflGEY/",
-"time": "19:00",
-"title": "Bingo Bash!",
-"venue": "Little Wekiva Brewery",
 "weekly": true
 },
 {
@@ -4706,8 +3928,8 @@
 "cat": "fitness_run_club",
 "city": "orlando",
 "date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Run Club",
+"link": "https://ivanhoeparkbrewing.com/event/ipbco-run-club-11/",
+"title": "IPBCo Run Club",
 "venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
@@ -4812,6 +4034,16 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2027-01-07",
+"link": "https://ivanhoeparkbrewing.com/event/trivia-night-11/",
+"time": "19:00",
+"title": "Trivia Night",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-07",
 "link": "https://www.instagram.com/p/DeGSStLtiZd/",
 "time": "19:00",
 "title": "Feisty Trivia",
@@ -4853,15 +4085,6 @@
 "link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
 "title": "Tabletop Thursday",
 "venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2027-01-07",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Empire Trivia",
-"venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
 {
@@ -5112,6 +4335,16 @@
 "weekly": true
 },
 {
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2027-01-10",
+"link": "https://ivanhoeparkbrewing.com/event/ivanhoe-village-farmers-market-12/",
+"time": "13:00",
+"title": "Ivanhoe Village Farmers Market",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
 "cat": "drink_special",
 "city": "orlando",
 "date": "2027-01-10",
@@ -5137,15 +4370,6 @@
 "link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
 "title": "Mug Club Day",
 "venue": "Deviant Wolfe Brewing",
-"weekly": true
-},
-{
-"cat": "market_vendor",
-"city": "orlando",
-"date": "2027-01-10",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Ivanhoe Village Farmers Market",
-"venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
 {
@@ -5320,15 +4544,6 @@
 "weekly": true
 },
 {
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2027-01-11",
-"link": "https://www.instagram.com/p/Dd9_d-2STAI/",
-"title": "Mahjong Mondays",
-"venue": "À La Cart Milk District",
-"weekly": true
-},
-{
 "cat": "beer_release_tap_takeover",
 "city": "orlando",
 "date": "2027-01-12",
@@ -5376,16 +4591,6 @@
 "time": "19:00",
 "title": "Poker League",
 "venue": "Home State Brewing Co.",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "orlando",
-"date": "2027-01-12",
-"link": "https://www.instagram.com/p/DeuA-EflGEY/",
-"time": "19:00",
-"title": "Bingo Bash!",
-"venue": "Little Wekiva Brewery",
 "weekly": true
 },
 {
@@ -5466,8 +4671,8 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2027-01-12",
-"link": "https://www.instagram.com/p/Dd9_d-2STAI/",
-"title": "Trivia Tuesdays",
+"link": "https://www.instagram.com/p/Dgv3MsuSOed/",
+"title": "Winter Trivia League",
 "venue": "À La Cart Milk District",
 "weekly": true
 },
@@ -5613,8 +4818,8 @@
 "cat": "fitness_run_club",
 "city": "orlando",
 "date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgaigsJTn9k/",
-"title": "Run Club",
+"link": "https://ivanhoeparkbrewing.com/event/ipbco-run-club-12/",
+"title": "IPBCo Run Club",
 "venue": "Ivanhoe Park Brewing Co",
 "weekly": true
 },
@@ -5669,10 +4874,107 @@
 "cat": "trivia_games",
 "city": "orlando",
 "date": "2027-01-14",
+"link": "https://www.instagram.com/p/DfpySzNvIRf/",
+"time": "17:00",
+"title": "Game Night",
+"venue": "Ironhead Brewing",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dd1iFNjEQWv/",
+"time": "18:00",
+"title": "Trivia hosted by Puzzles Entertainment",
+"venue": "Crooked Can Minneola",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/DeZuJU2Kc6N/",
+"time": "18:15",
+"title": "Run Club",
+"venue": "Windermere Brewing Company",
+"weekly": true
+},
+{
+"cat": "fitness_run_club",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeMqRRHxK7y/",
+"time": "18:30",
+"title": "Run Club",
+"venue": "Tactical Brewing Co.",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dg7tYDuRh_M/",
+"time": "19:00",
+"title": "Jukebox Bingo",
+"venue": "Home State Brewing Co.",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
 "link": "https://ivanhoeparkbrewing.com/event/trivia-night-12/",
 "time": "19:00",
 "title": "Trivia Night",
 "venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeGSStLtiZd/",
+"time": "19:00",
+"title": "Feisty Trivia",
+"venue": "RockPit Brewing & Distilling",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeKLuMxEQRd/",
+"time": "19:00",
+"title": "Singo Music Bingo",
+"venue": "Toll Road Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgvFRDHEQVa/",
+"title": "Trivia Thursdays",
+"venue": "Brewlando Maitland",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgvFRDHEQVa/",
+"title": "Trivia Thursdays",
+"venue": "Brewlando Sanford",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DeKDm7rjHhJ/",
+"title": "Tabletop Thursday",
+"venue": "Deviant Wolfe Brewing",
 "weekly": true
 },
 {
@@ -5682,6 +4984,24 @@
 "link": "https://ivanhoeparkbrewing.com/event/tasty-thursdays-12/",
 "title": "Tasty Thursdays",
 "venue": "Ivanhoe Park Lager House",
+"weekly": true
+},
+{
+"cat": "other",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/reel/DggLsARxRCE/",
+"title": "Tribe Called Thursdays",
+"venue": "The Commission Beer Chamber",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "orlando",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dg8l-Behztu/",
+"title": "Winter Trivia League",
+"venue": "À La Cart SoDo District",
 "weekly": true
 },
 {
@@ -5842,6 +5162,15 @@
 "title": "Case of the Mondays Case Special",
 "venue": "Ivanhoe Park Brewing Co",
 "weekly": true
+},
+{
+"cat": "other",
+"city": "orlando",
+"date": "2027-01-19",
+"link": "https://ivanhoeparkbrewing.com/event/tennis-on-tap/",
+"time": "18:30",
+"title": "Tennis on Tap",
+"venue": "Ivanhoe Park Brewing Co"
 },
 {
 "cat": "drink_special",
@@ -6024,81 +5353,67 @@
 "venue": "Ivanhoe Park Lager House"
 },
 {
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://ivanhoeparkbrewing.com/event/lenador-argentinian-grill-68/",
+"time": "12:00",
+"title": "Food truck: Lenador Argentinian Grill",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
+},
+{
 "cat": "festival_party",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgaQBMUxJnW/",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://ivanhoeparkbrewing.com/event/family-day-at-ipbco-4/",
 "time": "13:00",
-"title": "New Year's Eve",
-"venue": "Gulf Pine Brewing"
+"title": "Family Day at IPBCo",
+"venue": "Ivanhoe Park Brewing Co"
+},
+{
+"cat": "market_vendor",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://ivanhoeparkbrewing.com/event/ivanhoe-village-farmers-market-14/",
+"time": "13:00",
+"title": "Ivanhoe Village Farmers Market",
+"venue": "Ivanhoe Park Brewing Co",
+"weekly": true
 },
 {
 "cat": "class_workshop",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgqnaMUIGRK/",
-"time": "17:30",
-"title": "Drink & Draw",
-"venue": "Deviant Libation",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://www.instagram.com/p/DhlCBZsiTiC/",
+"time": "14:00",
+"title": "Paint 'N' Sip with Adventures on Tap",
+"venue": "Deviant Wolfe Brewing"
+},
+{
+"cat": "food_truck_food_special",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://ivanhoeparkbrewing.com/event/wing-king-7/",
+"title": "Food truck: Wing King",
+"venue": "Ivanhoe Park Brewing Co"
+},
+{
+"cat": "drink_special",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://ivanhoeparkbrewing.com/event/case-of-the-sundays-14/",
+"title": "Case Of The Sundays",
+"venue": "Ivanhoe Park Lager House",
 "weekly": true
 },
 {
-"cat": "other",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dg83amboAmR/",
-"time": "18:00",
-"title": "Poly Meetup",
-"venue": "Deviant Libation",
-"weekly": true
-},
-{
-"cat": "fitness_run_club",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "19:00",
-"title": "Run Club",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
-"cat": "comedy_open_mic",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgolhd6xH_B/",
-"time": "19:00",
-"title": "Open Mic Night",
-"venue": "Wild Rover Brewing Company",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgfO4JVjksk/",
-"time": "19:30",
-"title": "Bingo Thursday",
-"venue": "Dented Keg Ale Works",
-"weekly": true
-},
-{
-"cat": "festival_party",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/Dgdf3Pgjq6V/",
-"time": "20:30",
-"title": "New Year's Eve with Buzz Snyder",
-"venue": "Dented Keg Ale Works"
-},
-{
-"cat": "festival_party",
-"city": "tampa",
-"date": "2026-12-31",
-"link": "https://www.instagram.com/p/DgxhcmAv6kP/",
-"time": "21:00",
-"title": "New Year's Eve Karaoke",
-"venue": "Common Dialect Beerworks"
+"cat": "live_music",
+"city": "orlando",
+"date": "2027-01-24",
+"link": "https://www.instagram.com/p/DhGKbawlJgA/",
+"title": "Sideward Sabbath Vol. VIII",
+"venue": "Sideward Brewing"
 },
 {
 "cat": "food_truck_food_special",
@@ -6118,16 +5433,6 @@
 "time": "12:00",
 "title": "Friday Lunch Special",
 "venue": "Common Dialect Beerworks",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-01",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "17:00",
-"title": "Tower 10 Burgers Food Truck",
-"venue": "Crooked Thumb Brewery",
 "weekly": true
 },
 {
@@ -6170,16 +5475,6 @@
 "venue": "Wulfaven Brewing Company"
 },
 {
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-03",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "13:00",
-"title": "Tower 10 Tacos Food Truck",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
 "cat": "fundraiser_community",
 "city": "tampa",
 "date": "2027-01-03",
@@ -6216,26 +5511,6 @@
 "link": "https://www.instagram.com/p/DgpiVGLjug6/",
 "title": "Taco Tuesday",
 "venue": "Dented Keg Ale Works",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "17:00",
-"title": "Bella Vita Pizza Food Truck",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "tampa",
-"date": "2027-01-06",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "19:00",
-"title": "Trivia Night",
-"venue": "Crooked Thumb Brewery",
 "weekly": true
 },
 {
@@ -6288,16 +5563,6 @@
 "weekly": true
 },
 {
-"cat": "fitness_run_club",
-"city": "tampa",
-"date": "2027-01-07",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "19:00",
-"title": "Run Club",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
 "cat": "comedy_open_mic",
 "city": "tampa",
 "date": "2027-01-07",
@@ -6338,16 +5603,6 @@
 "weekly": true
 },
 {
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-08",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "17:00",
-"title": "Tower 10 Burgers Food Truck",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
 "cat": "other",
 "city": "tampa",
 "date": "2027-01-08",
@@ -6375,16 +5630,6 @@
 "time": "20:00",
 "title": "Karaoke",
 "venue": "Dented Keg Ale Works",
-"weekly": true
-},
-{
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-10",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "13:00",
-"title": "Tower 10 Tacos Food Truck",
-"venue": "Crooked Thumb Brewery",
 "weekly": true
 },
 {
@@ -6427,26 +5672,6 @@
 "weekly": true
 },
 {
-"cat": "food_truck_food_special",
-"city": "tampa",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "17:00",
-"title": "Bella Vita Pizza Food Truck",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
-"cat": "trivia_games",
-"city": "tampa",
-"date": "2027-01-13",
-"link": "https://www.instagram.com/p/DgairGzITs8/",
-"time": "19:00",
-"title": "Trivia Night",
-"venue": "Crooked Thumb Brewery",
-"weekly": true
-},
-{
 "cat": "comedy_open_mic",
 "city": "tampa",
 "date": "2027-01-13",
@@ -6474,7 +5699,47 @@
 "title": "Wing Wednesday",
 "venue": "Dented Keg Ale Works",
 "weekly": true
+},
+{
+"cat": "class_workshop",
+"city": "tampa",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgqnaMUIGRK/",
+"time": "17:30",
+"title": "Drink & Draw",
+"venue": "Deviant Libation",
+"weekly": true
+},
+{
+"cat": "other",
+"city": "tampa",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dg83amboAmR/",
+"time": "18:00",
+"title": "Poly Meetup",
+"venue": "Deviant Libation",
+"weekly": true
+},
+{
+"cat": "comedy_open_mic",
+"city": "tampa",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/Dgolhd6xH_B/",
+"time": "19:00",
+"title": "Open Mic Night",
+"venue": "Wild Rover Brewing Company",
+"weekly": true
+},
+{
+"cat": "trivia_games",
+"city": "tampa",
+"date": "2027-01-14",
+"link": "https://www.instagram.com/p/DgfO4JVjksk/",
+"time": "19:30",
+"title": "Bingo Thursday",
+"venue": "Dented Keg Ale Works",
+"weekly": true
 }
 ],
-"generated": "2026-12-31"
+"generated": "2027-01-01"
 }
